@@ -2,6 +2,7 @@
 
 이 저장소에 새 규칙 파일을 올리면, 서버(api.jamkkanmanyo.com)가 2분마다 확인해 **안전 기준을 통과할 때만** 자동 배포합니다. PC가 꺼져 있어도 동작합니다.
 
+- `rules/FORMAT.md` — **파일 형식·누적 규칙·안전 기준 (매일 작업 전에 반드시 읽기)**
 - `rules/pending/rules-YYYYMMDDNN.json` — 배포할 규칙 (version 이 가장 큰 파일이 현재 배포본보다 크면 배포 시도)
 - `rules/*_samples.txt` — 오탐·탐지율 검사용 예문 (서버가 함께 가져감)
 - `rules/base_lexicon.reference.json` — 참고용 (서버는 이 파일을 쓰지 않음. 종류·가중치는 앱/서버 코드로만 바뀜)
