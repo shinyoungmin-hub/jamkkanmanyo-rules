@@ -12,9 +12,11 @@
   - 국가기관·병의원·택배·배달·과태료·청첩장·부고 등 **링크로 유인하는 주제**는 LURE_TOPIC 에 넣어요.
     → 모르는 번호 + 링크 + 이 주제 + 공식 도메인(.go.kr / gov.kr) 아님 = 앱이 '위험'으로 분류.
   - 단어 길이 2~30자, 종류당 150개 이하, 하루 새 단어 100개 이하.
+- `callTerms` 종류(통화 녹음 분석용, 띄어쓰기 없이 2~30자, 종류당 60개 이하): INSTITUTION, CRIME_INVOLVEMENT, SAFE_ACCOUNT, CASH_HANDOFF, LOAN_BAIT, ADVANCE_FEE, FAMILY_IMPERSONATION, REMOTE_APP, CREDENTIALS, SECRECY, FAMILY_THREAT, URGENCY
+- 흔한 말(확인, 안내, 고객님, 엄마 등)은 넣지 않아요 — 정상 문자 오탐이 생기면 서버가 배포를 막아요.
 - `directory`: 공식 대표번호만(010·070 금지, 숫자 3~12자리). 하루 새 번호 50개 이하.
 - 예문: 새 수법 사기 문자 예시를 `rules/scam_samples.txt` 에 한 줄씩 추가하면 탐지 검사가 강해져요.
-  비슷한 정상 문자도 `rules/benign_samples.txt` 에 추가하면 오탐 검사가 강해져요. **실제 개인 번호·이름·링크는 넣지 않아요.**
+  사기 통화 대화 예시는 `rules/call_scam_samples.txt`, 헷갈릴 정상 통화는 `rules/call_benign_samples.txt`. 비슷한 정상 문자도 `rules/benign_samples.txt` 에 추가하면 오탐 검사가 강해져요. **실제 개인 번호·이름·링크는 넣지 않아요.**
 
 ## 필드 설명 (서버 코드 주석 그대로)
 ```
