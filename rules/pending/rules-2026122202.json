@@ -1,0 +1,424 @@
+{
+  "version": 2026122202,
+  "publishedAt": "2026-12-22",
+  "addTerms": {
+    "INSTITUTION_IMPERSONATION": [
+      "공소청",
+      "중대범죄수사청",
+      "중수청",
+      "신용정보원",
+      "자산검수",
+      "자산검증",
+      "국가가관리",
+      "명의도용방지",
+      "위임장과신분증",
+      "신분증과위임장",
+      "교통민원24",
+      "과속단속",
+      "범칙금미납",
+      "과태료납부안내",
+      "등기미수령",
+      "집행관",
+      "환급대상자",
+      "공제누락",
+      "환급금지급",
+      "통관보류"
+    ],
+    "REMOTE_CONTROL": [
+      "배송진행불가",
+      "정보수정필요",
+      "정보수정",
+      "주소불일치",
+      "관세미납",
+      "결제정보입력",
+      "보안모듈",
+      "보안점검",
+      "주식거래앱",
+      "전용앱",
+      "내역확인",
+      "알서포트",
+      "러스트데스크",
+      "rustdesk",
+      "알지뷰어",
+      "원격지원",
+      "프로그램설치",
+      "컴퓨터로접속",
+      "pc로접속"
+    ],
+    "MONEY_REQUEST": [
+      "상품권구매",
+      "구매실적",
+      "대출한도",
+      "대환대출",
+      "기존대출상환",
+      "선입금",
+      "신용점수상향",
+      "수익보장",
+      "손실회복",
+      "합의금",
+      "작전주"
+    ],
+    "URGENCY": [
+      "누구에게도알리지",
+      "아무에게도알리지",
+      "비밀로하",
+      "즉시납부",
+      "납부바랍"
+    ],
+    "AUTH_CODE": [
+      "신분증사진",
+      "신분증촬영",
+      "신분증을찍",
+      "주민등록번호"
+    ],
+    "DEVICE_BROKEN": [
+      "보험금신청",
+      "액정이깨"
+    ],
+    "NEW_NUMBER_CLAIM": [
+      "임시폰",
+      "임시번호"
+    ],
+    "MESSENGER_CONTEXT": [
+      "리딩방",
+      "비공개프로젝트",
+      "국외발신",
+      "국제발신"
+    ],
+    "LURE_TOPIC": [
+      "등기우편",
+      "등기우편확인",
+      "우편물확인",
+      "구속영장",
+      "모바일부고",
+      "모바일청첩장"
+    ]
+  },
+  "removeTerms": {},
+  "sources": [
+    {
+      "title": "금감원 소비자경보 2026-28호 주민센터 직원 사칭 보이스피싱 (2026-11-13)",
+      "url": "https://eiec.kdi.re.kr/policy/materialView.do?num=289444"
+    },
+    {
+      "title": "금감원 소비자경보 2026-29호 증권사 사칭 가짜 주식거래 앱 (2026-12-08)",
+      "url": "https://eiec.kdi.re.kr/policy/materialView.do?num=290851"
+    },
+    {
+      "title": "금감원 소비자경보 2026-30호 택배·교통범칙금 사칭 스미싱 (2026-12-13)",
+      "url": "https://www.segye.com/newsView/20261213508382"
+    },
+    {
+      "title": "제주경찰청 교통과태료 사칭 스미싱 1,080만원 피해 (2026-12-16)",
+      "url": "https://www.news1.kr/local/jeju/6388528"
+    },
+    {
+      "title": "금감원 소비자경보 상품권 구매실적 대출 사기 (2026-08-10)",
+      "url": "https://m.news.nate.com/view/20260809n05217"
+    },
+    {
+      "title": "연말정산 환급 사칭 스미싱 (2026-11)",
+      "url": "https://tilnote.io/en/pages/6af3a4573f50d40607ec3962"
+    },
+    {
+      "title": "Voice Phishing Gang Arrested for Stealing 3.1 Billion Won Using Fake Arrest Warrants (SBS, 2026-10-26)",
+      "url": "https://news.sbs.co.kr/english/endPagePrintPopup.do?news_id=N1008815120"
+    },
+    {
+      "title": "보이스피싱 피해액 1조2578억 (아이뉴스24, 경찰청 자료)",
+      "url": "https://www.inews24.com/view/2008688"
+    },
+    {
+      "title": "경찰청 국가수사본부, '해외결제 승인' 미끼 문자 주의 (쿠키뉴스 2023-05-03)",
+      "url": "https://www.kukinews.com/article/view/kuk202305030199"
+    },
+    {
+      "title": "이스트시큐리티 ESRC, 해외결제 위장 스미싱 IP 주소 접속 유도 (보안뉴스)",
+      "url": "https://m.boannews.com/html/detail.html?idx=102322"
+    },
+    {
+      "title": "금감원, 원격지원 프로그램 악용 신종 파밍 주의 (아이뉴스24)",
+      "url": "https://www.inews24.com/view/984944"
+    },
+    {
+      "title": "'교통 과태료 문자' 눌렀더니 1080만원이 감쪽같이 사라졌다 (뉴스1, 2026-12-16)",
+      "url": "https://www.news1.kr/local/jeju/6388528"
+    },
+    {
+      "title": "삼성화재 업무별 콜센터 안내",
+      "url": "https://www.samsungfire.com/customer/P_P06_02_02_007.html"
+    },
+    {
+      "title": "교보생명 홈페이지 (고객센터 1588-1001)",
+      "url": "https://www.kyobo.com/"
+    },
+    {
+      "title": "한화생명 사고보험금 안내 (대표전화 1588-6363)",
+      "url": "https://www.hanwhalife.com/main/myPage/insurance/accident/accidentInfo/MY_INAPAAP_P10000.do"
+    },
+    {
+      "title": "현대해상 홈페이지 (대표콜센터 1588-5656)",
+      "url": "https://www.hi.co.kr/"
+    },
+    {
+      "title": "DB손해보험 긴급출동 (고객센터 1588-0100)",
+      "url": "https://m.idbins.com/FMCLAV5412.do"
+    },
+    {
+      "title": "메리츠화재 보험금 청구 안내문 (1566-7711)",
+      "url": "https://cmdown.meritzfire.com/manager/cm/document/supply.pdf"
+    },
+    {
+      "title": "KB증권 고객센터 전화상담 안내",
+      "url": "https://www.kbsec.com/go.able?linkcd=m06060000"
+    },
+    {
+      "title": "미래에셋증권 고객지원/ARS센터",
+      "url": "https://securities.miraeasset.com/hki/hki3016/n01.do"
+    },
+    {
+      "title": "한국투자증권 고객센터 (1544-5000)",
+      "url": "https://www.trueetn.com/main/mall/opentrustwrap/WrapInfo.jsp?cmd=TF02eb010100&category=K"
+    },
+    {
+      "title": "T world ARS 상담 안내",
+      "url": "https://m.tworld.co.kr/customer/svc-info/service/detail?code=C00038"
+    },
+    {
+      "title": "와이즈유저 사업자 고객센터(이동전화)",
+      "url": "https://www.wiseuser.go.kr/square.do?boardtypecode=5900&boardno=6486"
+    },
+    {
+      "title": "한국통신사업자연합회 통신사업자 민원전화번호",
+      "url": "https://www.ktoa.or.kr/ko/civil-complaint/communication/contents"
+    },
+    {
+      "title": "LG유플러스 고객센터 안내",
+      "url": "https://m.lguplus.com/support/service/ars"
+    }
+  ],
+  "notes": "보험사 6곳·증권사 3곳·이동통신 3사 공식 대표번호 14개를 directory 에 추가(각 회사 공식 사이트·업계 단체 페이지로 확인). 새 수법 아님 → 공지 없음.",
+  "home": {
+    "stats": {
+      "year": 2025,
+      "cases": 23360,
+      "lossWon": 1257800000000,
+      "source": "경찰청 (국회 행정안전위 제출 자료)"
+    },
+    "recentCase": {
+      "date": "2026-12-16",
+      "title": "'교통 과태료 납부' 문자 링크 → 1,080만원 피해",
+      "body": "경찰을 사칭한 '교통 과태료 납부 안내' 문자의 링크를 눌러 결제 정보를 넣었다가 30대 남성이 1,080만원을 잃었어요. 링크를 눌렀다면 바로 카드사·은행에 거래 정지를 요청하세요.",
+      "source": "제주경찰청 (2026.12.16)"
+    }
+  },
+  "directory": [
+    {
+      "number": "112",
+      "name": "경찰 긴급신고"
+    },
+    {
+      "number": "182",
+      "name": "경찰민원콜센터"
+    },
+    {
+      "number": "1301",
+      "name": "검찰 콜센터"
+    },
+    {
+      "number": "1332",
+      "name": "금융감독원"
+    },
+    {
+      "number": "15771000",
+      "name": "국민건강보험공단"
+    },
+    {
+      "number": "1355",
+      "name": "국민연금공단"
+    },
+    {
+      "number": "126",
+      "name": "국세청"
+    },
+    {
+      "number": "110",
+      "name": "정부민원안내콜센터"
+    },
+    {
+      "number": "16442000",
+      "name": "건강보험심사평가원"
+    },
+    {
+      "number": "15881300",
+      "name": "우체국"
+    },
+    {
+      "number": "15881255",
+      "name": "CJ대한통운"
+    },
+    {
+      "number": "15880011",
+      "name": "한진택배"
+    },
+    {
+      "number": "15882121",
+      "name": "롯데택배"
+    },
+    {
+      "number": "15889988",
+      "name": "로젠택배"
+    },
+    {
+      "number": "15777011",
+      "name": "쿠팡"
+    },
+    {
+      "number": "15889999",
+      "name": "KB국민은행"
+    },
+    {
+      "number": "15778000",
+      "name": "신한은행"
+    },
+    {
+      "number": "15885000",
+      "name": "우리은행"
+    },
+    {
+      "number": "15991111",
+      "name": "하나은행"
+    },
+    {
+      "number": "16613000",
+      "name": "NH농협은행"
+    },
+    {
+      "number": "15662566",
+      "name": "IBK기업은행"
+    },
+    {
+      "number": "15993333",
+      "name": "카카오뱅크"
+    },
+    {
+      "number": "16617654",
+      "name": "토스뱅크"
+    },
+    {
+      "number": "15881688",
+      "name": "KB국민카드"
+    },
+    {
+      "number": "15447000",
+      "name": "신한카드"
+    },
+    {
+      "number": "15888700",
+      "name": "삼성카드"
+    },
+    {
+      "number": "15776000",
+      "name": "현대카드"
+    },
+    {
+      "number": "15888100",
+      "name": "롯데카드"
+    },
+    {
+      "number": "18001111",
+      "name": "하나카드"
+    },
+    {
+      "number": "15889955",
+      "name": "우리카드"
+    },
+    {
+      "number": "16444000",
+      "name": "NH농협카드"
+    },
+    {
+      "number": "15884000",
+      "name": "비씨카드"
+    },
+    {
+      "number": "15885114",
+      "name": "삼성화재"
+    },
+    {
+      "number": "15881001",
+      "name": "교보생명"
+    },
+    {
+      "number": "15886363",
+      "name": "한화생명"
+    },
+    {
+      "number": "15885656",
+      "name": "현대해상"
+    },
+    {
+      "number": "15880100",
+      "name": "DB손해보험"
+    },
+    {
+      "number": "15667711",
+      "name": "메리츠화재"
+    },
+    {
+      "number": "15886611",
+      "name": "KB증권"
+    },
+    {
+      "number": "15886800",
+      "name": "미래에셋증권"
+    },
+    {
+      "number": "15445000",
+      "name": "한국투자증권"
+    },
+    {
+      "number": "15990011",
+      "name": "SK텔레콤 고객센터"
+    },
+    {
+      "number": "0800116000",
+      "name": "SK텔레콤 고객센터(무료)"
+    },
+    {
+      "number": "15880010",
+      "name": "KT 고객센터"
+    },
+    {
+      "number": "15440010",
+      "name": "LG유플러스 고객센터"
+    },
+    {
+      "number": "0800197000",
+      "name": "LG유플러스 고객센터(무료)"
+    }
+  ],
+  "callTerms": {
+    "REMOTE_APP": [
+      "컴퓨터 켜",
+      "컴퓨터를 켜",
+      "피시 켜",
+      "PC 켜",
+      "인터넷 주소",
+      "주소창",
+      "주소를 불러",
+      "아이피 주소",
+      "프로그램 설치",
+      "프로그램을 설치",
+      "원격 지원",
+      "알서포트",
+      "알지뷰어",
+      "러스트데스크",
+      "화면 공유"
+    ],
+    "CREDENTIALS": [
+      "확인코드",
+      "승인코드"
+    ]
+  }
+}
