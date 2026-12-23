@@ -1,0 +1,1375 @@
+{
+ "_comment": "문구 이력 장부 — 문구별 처음 들어간 버전·날짜·근거 출처, 빠진 버전. tools/audit.py --update-ledger 가 갱신한다. 서버·앱은 이 파일을 읽지 않는다.",
+ "addTerms": {
+  "AUTH_CODE": {
+   "신분증사진": {
+    "addedVersion": "2026122002",
+    "addedAt": "2026-12-20",
+    "sources": [
+     "https://eiec.kdi.re.kr/policy/materialView.do?num=289444",
+     "https://eiec.kdi.re.kr/policy/materialView.do?num=290851",
+     "https://www.segye.com/newsView/20261213508382"
+    ],
+    "removedVersion": null
+   },
+   "신분증을찍": {
+    "addedVersion": "2026122002",
+    "addedAt": "2026-12-20",
+    "sources": [
+     "https://eiec.kdi.re.kr/policy/materialView.do?num=289444",
+     "https://eiec.kdi.re.kr/policy/materialView.do?num=290851",
+     "https://www.segye.com/newsView/20261213508382"
+    ],
+    "removedVersion": null
+   },
+   "신분증촬영": {
+    "addedVersion": "2026122002",
+    "addedAt": "2026-12-20",
+    "sources": [
+     "https://eiec.kdi.re.kr/policy/materialView.do?num=289444",
+     "https://eiec.kdi.re.kr/policy/materialView.do?num=290851",
+     "https://www.segye.com/newsView/20261213508382"
+    ],
+    "removedVersion": null
+   },
+   "주민등록번호": {
+    "addedVersion": "2026122002",
+    "addedAt": "2026-12-20",
+    "sources": [
+     "https://eiec.kdi.re.kr/policy/materialView.do?num=289444",
+     "https://eiec.kdi.re.kr/policy/materialView.do?num=290851",
+     "https://www.segye.com/newsView/20261213508382"
+    ],
+    "removedVersion": null
+   }
+  },
+  "DEVICE_BROKEN": {
+   "보험금신청": {
+    "addedVersion": "2026122002",
+    "addedAt": "2026-12-20",
+    "sources": [
+     "https://eiec.kdi.re.kr/policy/materialView.do?num=289444",
+     "https://eiec.kdi.re.kr/policy/materialView.do?num=290851",
+     "https://www.segye.com/newsView/20261213508382"
+    ],
+    "removedVersion": null
+   },
+   "액정이깨": {
+    "addedVersion": "2026122002",
+    "addedAt": "2026-12-20",
+    "sources": [
+     "https://eiec.kdi.re.kr/policy/materialView.do?num=289444",
+     "https://eiec.kdi.re.kr/policy/materialView.do?num=290851",
+     "https://www.segye.com/newsView/20261213508382"
+    ],
+    "removedVersion": null
+   }
+  },
+  "INSTITUTION_IMPERSONATION": {
+   "공소청": {
+    "addedVersion": "2026122002",
+    "addedAt": "2026-12-20",
+    "sources": [
+     "https://eiec.kdi.re.kr/policy/materialView.do?num=289444",
+     "https://eiec.kdi.re.kr/policy/materialView.do?num=290851",
+     "https://www.segye.com/newsView/20261213508382"
+    ],
+    "removedVersion": null
+   },
+   "공제누락": {
+    "addedVersion": "2026122002",
+    "addedAt": "2026-12-20",
+    "sources": [
+     "https://eiec.kdi.re.kr/policy/materialView.do?num=289444",
+     "https://eiec.kdi.re.kr/policy/materialView.do?num=290851",
+     "https://www.segye.com/newsView/20261213508382"
+    ],
+    "removedVersion": null
+   },
+   "과속단속": {
+    "addedVersion": "2026122002",
+    "addedAt": "2026-12-20",
+    "sources": [
+     "https://eiec.kdi.re.kr/policy/materialView.do?num=289444",
+     "https://eiec.kdi.re.kr/policy/materialView.do?num=290851",
+     "https://www.segye.com/newsView/20261213508382"
+    ],
+    "removedVersion": null
+   },
+   "과태료납부안내": {
+    "addedVersion": "2026122002",
+    "addedAt": "2026-12-20",
+    "sources": [
+     "https://eiec.kdi.re.kr/policy/materialView.do?num=289444",
+     "https://eiec.kdi.re.kr/policy/materialView.do?num=290851",
+     "https://www.segye.com/newsView/20261213508382"
+    ],
+    "removedVersion": null
+   },
+   "교통민원24": {
+    "addedVersion": "2026122002",
+    "addedAt": "2026-12-20",
+    "sources": [
+     "https://eiec.kdi.re.kr/policy/materialView.do?num=289444",
+     "https://eiec.kdi.re.kr/policy/materialView.do?num=290851",
+     "https://www.segye.com/newsView/20261213508382"
+    ],
+    "removedVersion": null
+   },
+   "국가가관리": {
+    "addedVersion": "2026122002",
+    "addedAt": "2026-12-20",
+    "sources": [
+     "https://eiec.kdi.re.kr/policy/materialView.do?num=289444",
+     "https://eiec.kdi.re.kr/policy/materialView.do?num=290851",
+     "https://www.segye.com/newsView/20261213508382"
+    ],
+    "removedVersion": null
+   },
+   "등기미수령": {
+    "addedVersion": "2026122002",
+    "addedAt": "2026-12-20",
+    "sources": [
+     "https://eiec.kdi.re.kr/policy/materialView.do?num=289444",
+     "https://eiec.kdi.re.kr/policy/materialView.do?num=290851",
+     "https://www.segye.com/newsView/20261213508382"
+    ],
+    "removedVersion": null
+   },
+   "명의도용방지": {
+    "addedVersion": "2026122002",
+    "addedAt": "2026-12-20",
+    "sources": [
+     "https://eiec.kdi.re.kr/policy/materialView.do?num=289444",
+     "https://eiec.kdi.re.kr/policy/materialView.do?num=290851",
+     "https://www.segye.com/newsView/20261213508382"
+    ],
+    "removedVersion": null
+   },
+   "범칙금미납": {
+    "addedVersion": "2026122002",
+    "addedAt": "2026-12-20",
+    "sources": [
+     "https://eiec.kdi.re.kr/policy/materialView.do?num=289444",
+     "https://eiec.kdi.re.kr/policy/materialView.do?num=290851",
+     "https://www.segye.com/newsView/20261213508382"
+    ],
+    "removedVersion": null
+   },
+   "신분증과위임장": {
+    "addedVersion": "2026122002",
+    "addedAt": "2026-12-20",
+    "sources": [
+     "https://eiec.kdi.re.kr/policy/materialView.do?num=289444",
+     "https://eiec.kdi.re.kr/policy/materialView.do?num=290851",
+     "https://www.segye.com/newsView/20261213508382"
+    ],
+    "removedVersion": null
+   },
+   "신용정보원": {
+    "addedVersion": "2026122002",
+    "addedAt": "2026-12-20",
+    "sources": [
+     "https://eiec.kdi.re.kr/policy/materialView.do?num=289444",
+     "https://eiec.kdi.re.kr/policy/materialView.do?num=290851",
+     "https://www.segye.com/newsView/20261213508382"
+    ],
+    "removedVersion": null
+   },
+   "위임장과신분증": {
+    "addedVersion": "2026122002",
+    "addedAt": "2026-12-20",
+    "sources": [
+     "https://eiec.kdi.re.kr/policy/materialView.do?num=289444",
+     "https://eiec.kdi.re.kr/policy/materialView.do?num=290851",
+     "https://www.segye.com/newsView/20261213508382"
+    ],
+    "removedVersion": null
+   },
+   "자산검수": {
+    "addedVersion": "2026122002",
+    "addedAt": "2026-12-20",
+    "sources": [
+     "https://eiec.kdi.re.kr/policy/materialView.do?num=289444",
+     "https://eiec.kdi.re.kr/policy/materialView.do?num=290851",
+     "https://www.segye.com/newsView/20261213508382"
+    ],
+    "removedVersion": null
+   },
+   "자산검증": {
+    "addedVersion": "2026122002",
+    "addedAt": "2026-12-20",
+    "sources": [
+     "https://eiec.kdi.re.kr/policy/materialView.do?num=289444",
+     "https://eiec.kdi.re.kr/policy/materialView.do?num=290851",
+     "https://www.segye.com/newsView/20261213508382"
+    ],
+    "removedVersion": null
+   },
+   "중대범죄수사청": {
+    "addedVersion": "2026122002",
+    "addedAt": "2026-12-20",
+    "sources": [
+     "https://eiec.kdi.re.kr/policy/materialView.do?num=289444",
+     "https://eiec.kdi.re.kr/policy/materialView.do?num=290851",
+     "https://www.segye.com/newsView/20261213508382"
+    ],
+    "removedVersion": null
+   },
+   "중수청": {
+    "addedVersion": "2026122002",
+    "addedAt": "2026-12-20",
+    "sources": [
+     "https://eiec.kdi.re.kr/policy/materialView.do?num=289444",
+     "https://eiec.kdi.re.kr/policy/materialView.do?num=290851",
+     "https://www.segye.com/newsView/20261213508382"
+    ],
+    "removedVersion": null
+   },
+   "집행관": {
+    "addedVersion": "2026122002",
+    "addedAt": "2026-12-20",
+    "sources": [
+     "https://eiec.kdi.re.kr/policy/materialView.do?num=289444",
+     "https://eiec.kdi.re.kr/policy/materialView.do?num=290851",
+     "https://www.segye.com/newsView/20261213508382"
+    ],
+    "removedVersion": null
+   },
+   "통관보류": {
+    "addedVersion": "2026122002",
+    "addedAt": "2026-12-20",
+    "sources": [
+     "https://eiec.kdi.re.kr/policy/materialView.do?num=289444",
+     "https://eiec.kdi.re.kr/policy/materialView.do?num=290851",
+     "https://www.segye.com/newsView/20261213508382"
+    ],
+    "removedVersion": null
+   },
+   "환급금지급": {
+    "addedVersion": "2026122002",
+    "addedAt": "2026-12-20",
+    "sources": [
+     "https://eiec.kdi.re.kr/policy/materialView.do?num=289444",
+     "https://eiec.kdi.re.kr/policy/materialView.do?num=290851",
+     "https://www.segye.com/newsView/20261213508382"
+    ],
+    "removedVersion": null
+   },
+   "환급대상자": {
+    "addedVersion": "2026122002",
+    "addedAt": "2026-12-20",
+    "sources": [
+     "https://eiec.kdi.re.kr/policy/materialView.do?num=289444",
+     "https://eiec.kdi.re.kr/policy/materialView.do?num=290851",
+     "https://www.segye.com/newsView/20261213508382"
+    ],
+    "removedVersion": null
+   },
+   "관공서라직접": {
+    "addedVersion": "2026122301",
+    "addedAt": "2026-12-23",
+    "sources": [
+     "https://www.newspim.com/news/view/20261222000747",
+     "https://www.kgnews.co.kr/news/article.html?no=924772",
+     "https://www.ajunews.com/view/20261222164226209"
+    ],
+    "removedVersion": null
+   },
+   "군부대": {
+    "addedVersion": "2026122301",
+    "addedAt": "2026-12-23",
+    "sources": [
+     "https://www.newspim.com/news/view/20261222000747",
+     "https://www.kgnews.co.kr/news/article.html?no=924772",
+     "https://www.ajunews.com/view/20261222164226209"
+    ],
+    "removedVersion": null
+   },
+   "군청직원": {
+    "addedVersion": "2026122301",
+    "addedAt": "2026-12-23",
+    "sources": [
+     "https://www.newspim.com/news/view/20261222000747",
+     "https://www.kgnews.co.kr/news/article.html?no=924772",
+     "https://www.ajunews.com/view/20261222164226209"
+    ],
+    "removedVersion": null
+   },
+   "수의계약": {
+    "addedVersion": "2026122301",
+    "addedAt": "2026-12-23",
+    "sources": [
+     "https://www.newspim.com/news/view/20261222000747",
+     "https://www.kgnews.co.kr/news/article.html?no=924772",
+     "https://www.ajunews.com/view/20261222164226209"
+    ],
+    "removedVersion": null
+   },
+   "수의계약한도": {
+    "addedVersion": "2026122301",
+    "addedAt": "2026-12-23",
+    "sources": [
+     "https://www.newspim.com/news/view/20261222000747",
+     "https://www.kgnews.co.kr/news/article.html?no=924772",
+     "https://www.ajunews.com/view/20261222164226209"
+    ],
+    "removedVersion": null
+   },
+   "행정점검": {
+    "addedVersion": "2026122301",
+    "addedAt": "2026-12-23",
+    "sources": [
+     "https://www.newspim.com/news/view/20261222000747",
+     "https://www.kgnews.co.kr/news/article.html?no=924772",
+     "https://www.ajunews.com/view/20261222164226209"
+    ],
+    "removedVersion": null
+   }
+  },
+  "LURE_TOPIC": {
+   "구속영장": {
+    "addedVersion": "2026122002",
+    "addedAt": "2026-12-20",
+    "sources": [
+     "https://eiec.kdi.re.kr/policy/materialView.do?num=289444",
+     "https://eiec.kdi.re.kr/policy/materialView.do?num=290851",
+     "https://www.segye.com/newsView/20261213508382"
+    ],
+    "removedVersion": null
+   },
+   "등기우편": {
+    "addedVersion": "2026122002",
+    "addedAt": "2026-12-20",
+    "sources": [
+     "https://eiec.kdi.re.kr/policy/materialView.do?num=289444",
+     "https://eiec.kdi.re.kr/policy/materialView.do?num=290851",
+     "https://www.segye.com/newsView/20261213508382"
+    ],
+    "removedVersion": null
+   },
+   "등기우편확인": {
+    "addedVersion": "2026122002",
+    "addedAt": "2026-12-20",
+    "sources": [
+     "https://eiec.kdi.re.kr/policy/materialView.do?num=289444",
+     "https://eiec.kdi.re.kr/policy/materialView.do?num=290851",
+     "https://www.segye.com/newsView/20261213508382"
+    ],
+    "removedVersion": null
+   },
+   "모바일부고": {
+    "addedVersion": "2026122002",
+    "addedAt": "2026-12-20",
+    "sources": [
+     "https://eiec.kdi.re.kr/policy/materialView.do?num=289444",
+     "https://eiec.kdi.re.kr/policy/materialView.do?num=290851",
+     "https://www.segye.com/newsView/20261213508382"
+    ],
+    "removedVersion": null
+   },
+   "모바일청첩장": {
+    "addedVersion": "2026122002",
+    "addedAt": "2026-12-20",
+    "sources": [
+     "https://eiec.kdi.re.kr/policy/materialView.do?num=289444",
+     "https://eiec.kdi.re.kr/policy/materialView.do?num=290851",
+     "https://www.segye.com/newsView/20261213508382"
+    ],
+    "removedVersion": null
+   },
+   "우편물확인": {
+    "addedVersion": "2026122002",
+    "addedAt": "2026-12-20",
+    "sources": [
+     "https://eiec.kdi.re.kr/policy/materialView.do?num=289444",
+     "https://eiec.kdi.re.kr/policy/materialView.do?num=290851",
+     "https://www.segye.com/newsView/20261213508382"
+    ],
+    "removedVersion": null
+   },
+   "고수익부업": {
+    "addedVersion": "2026122301",
+    "addedAt": "2026-12-23",
+    "sources": [
+     "https://www.newspim.com/news/view/20261222000747",
+     "https://www.kgnews.co.kr/news/article.html?no=924772",
+     "https://www.ajunews.com/view/20261222164226209"
+    ],
+    "removedVersion": null
+   },
+   "고수익알바": {
+    "addedVersion": "2026122301",
+    "addedAt": "2026-12-23",
+    "sources": [
+     "https://www.newspim.com/news/view/20261222000747",
+     "https://www.kgnews.co.kr/news/article.html?no=924772",
+     "https://www.ajunews.com/view/20261222164226209"
+    ],
+    "removedVersion": null
+   },
+   "꿀알바": {
+    "addedVersion": "2026122301",
+    "addedAt": "2026-12-23",
+    "sources": [
+     "https://www.newspim.com/news/view/20261222000747",
+     "https://www.kgnews.co.kr/news/article.html?no=924772",
+     "https://www.ajunews.com/view/20261222164226209"
+    ],
+    "removedVersion": null
+   },
+   "단기알바모집": {
+    "addedVersion": "2026122301",
+    "addedAt": "2026-12-23",
+    "sources": [
+     "https://www.newspim.com/news/view/20261222000747",
+     "https://www.kgnews.co.kr/news/article.html?no=924772",
+     "https://www.ajunews.com/view/20261222164226209"
+    ],
+    "removedVersion": null
+   },
+   "부업알바": {
+    "addedVersion": "2026122301",
+    "addedAt": "2026-12-23",
+    "sources": [
+     "https://www.newspim.com/news/view/20261222000747",
+     "https://www.kgnews.co.kr/news/article.html?no=924772",
+     "https://www.ajunews.com/view/20261222164226209"
+    ],
+    "removedVersion": null
+   },
+   "재택부업": {
+    "addedVersion": "2026122301",
+    "addedAt": "2026-12-23",
+    "sources": [
+     "https://www.newspim.com/news/view/20261222000747",
+     "https://www.kgnews.co.kr/news/article.html?no=924772",
+     "https://www.ajunews.com/view/20261222164226209"
+    ],
+    "removedVersion": null
+   }
+  },
+  "MESSENGER_CONTEXT": {
+   "국외발신": {
+    "addedVersion": "2026122002",
+    "addedAt": "2026-12-20",
+    "sources": [
+     "https://eiec.kdi.re.kr/policy/materialView.do?num=289444",
+     "https://eiec.kdi.re.kr/policy/materialView.do?num=290851",
+     "https://www.segye.com/newsView/20261213508382"
+    ],
+    "removedVersion": null
+   },
+   "국제발신": {
+    "addedVersion": "2026122002",
+    "addedAt": "2026-12-20",
+    "sources": [
+     "https://eiec.kdi.re.kr/policy/materialView.do?num=289444",
+     "https://eiec.kdi.re.kr/policy/materialView.do?num=290851",
+     "https://www.segye.com/newsView/20261213508382"
+    ],
+    "removedVersion": null
+   },
+   "리딩방": {
+    "addedVersion": "2026122002",
+    "addedAt": "2026-12-20",
+    "sources": [
+     "https://eiec.kdi.re.kr/policy/materialView.do?num=289444",
+     "https://eiec.kdi.re.kr/policy/materialView.do?num=290851",
+     "https://www.segye.com/newsView/20261213508382"
+    ],
+    "removedVersion": null
+   },
+   "비공개프로젝트": {
+    "addedVersion": "2026122002",
+    "addedAt": "2026-12-20",
+    "sources": [
+     "https://eiec.kdi.re.kr/policy/materialView.do?num=289444",
+     "https://eiec.kdi.re.kr/policy/materialView.do?num=290851",
+     "https://www.segye.com/newsView/20261213508382"
+    ],
+    "removedVersion": null
+   },
+   "단체방초대": {
+    "addedVersion": "2026122301",
+    "addedAt": "2026-12-23",
+    "sources": [
+     "https://www.newspim.com/news/view/20261222000747",
+     "https://www.kgnews.co.kr/news/article.html?no=924772",
+     "https://www.ajunews.com/view/20261222164226209"
+    ],
+    "removedVersion": null
+   },
+   "단체카톡방": {
+    "addedVersion": "2026122301",
+    "addedAt": "2026-12-23",
+    "sources": [
+     "https://www.newspim.com/news/view/20261222000747",
+     "https://www.kgnews.co.kr/news/article.html?no=924772",
+     "https://www.ajunews.com/view/20261222164226209"
+    ],
+    "removedVersion": null
+   }
+  },
+  "MONEY_REQUEST": {
+   "구매실적": {
+    "addedVersion": "2026122002",
+    "addedAt": "2026-12-20",
+    "sources": [
+     "https://eiec.kdi.re.kr/policy/materialView.do?num=289444",
+     "https://eiec.kdi.re.kr/policy/materialView.do?num=290851",
+     "https://www.segye.com/newsView/20261213508382"
+    ],
+    "removedVersion": null
+   },
+   "기존대출상환": {
+    "addedVersion": "2026122002",
+    "addedAt": "2026-12-20",
+    "sources": [
+     "https://eiec.kdi.re.kr/policy/materialView.do?num=289444",
+     "https://eiec.kdi.re.kr/policy/materialView.do?num=290851",
+     "https://www.segye.com/newsView/20261213508382"
+    ],
+    "removedVersion": null
+   },
+   "대출한도": {
+    "addedVersion": "2026122002",
+    "addedAt": "2026-12-20",
+    "sources": [
+     "https://eiec.kdi.re.kr/policy/materialView.do?num=289444",
+     "https://eiec.kdi.re.kr/policy/materialView.do?num=290851",
+     "https://www.segye.com/newsView/20261213508382"
+    ],
+    "removedVersion": null
+   },
+   "대환대출": {
+    "addedVersion": "2026122002",
+    "addedAt": "2026-12-20",
+    "sources": [
+     "https://eiec.kdi.re.kr/policy/materialView.do?num=289444",
+     "https://eiec.kdi.re.kr/policy/materialView.do?num=290851",
+     "https://www.segye.com/newsView/20261213508382"
+    ],
+    "removedVersion": null
+   },
+   "상품권구매": {
+    "addedVersion": "2026122002",
+    "addedAt": "2026-12-20",
+    "sources": [
+     "https://eiec.kdi.re.kr/policy/materialView.do?num=289444",
+     "https://eiec.kdi.re.kr/policy/materialView.do?num=290851",
+     "https://www.segye.com/newsView/20261213508382"
+    ],
+    "removedVersion": null
+   },
+   "선입금": {
+    "addedVersion": "2026122002",
+    "addedAt": "2026-12-20",
+    "sources": [
+     "https://eiec.kdi.re.kr/policy/materialView.do?num=289444",
+     "https://eiec.kdi.re.kr/policy/materialView.do?num=290851",
+     "https://www.segye.com/newsView/20261213508382"
+    ],
+    "removedVersion": null
+   },
+   "손실회복": {
+    "addedVersion": "2026122002",
+    "addedAt": "2026-12-20",
+    "sources": [
+     "https://eiec.kdi.re.kr/policy/materialView.do?num=289444",
+     "https://eiec.kdi.re.kr/policy/materialView.do?num=290851",
+     "https://www.segye.com/newsView/20261213508382"
+    ],
+    "removedVersion": null
+   },
+   "수익보장": {
+    "addedVersion": "2026122002",
+    "addedAt": "2026-12-20",
+    "sources": [
+     "https://eiec.kdi.re.kr/policy/materialView.do?num=289444",
+     "https://eiec.kdi.re.kr/policy/materialView.do?num=290851",
+     "https://www.segye.com/newsView/20261213508382"
+    ],
+    "removedVersion": null
+   },
+   "신용점수상향": {
+    "addedVersion": "2026122002",
+    "addedAt": "2026-12-20",
+    "sources": [
+     "https://eiec.kdi.re.kr/policy/materialView.do?num=289444",
+     "https://eiec.kdi.re.kr/policy/materialView.do?num=290851",
+     "https://www.segye.com/newsView/20261213508382"
+    ],
+    "removedVersion": null
+   },
+   "작전주": {
+    "addedVersion": "2026122002",
+    "addedAt": "2026-12-20",
+    "sources": [
+     "https://eiec.kdi.re.kr/policy/materialView.do?num=289444",
+     "https://eiec.kdi.re.kr/policy/materialView.do?num=290851",
+     "https://www.segye.com/newsView/20261213508382"
+    ],
+    "removedVersion": null
+   },
+   "합의금": {
+    "addedVersion": "2026122002",
+    "addedAt": "2026-12-20",
+    "sources": [
+     "https://eiec.kdi.re.kr/policy/materialView.do?num=289444",
+     "https://eiec.kdi.re.kr/policy/materialView.do?num=290851",
+     "https://www.segye.com/newsView/20261213508382"
+    ],
+    "removedVersion": null
+   },
+   "대리구매": {
+    "addedVersion": "2026122301",
+    "addedAt": "2026-12-23",
+    "sources": [
+     "https://www.newspim.com/news/view/20261222000747",
+     "https://www.kgnews.co.kr/news/article.html?no=924772",
+     "https://www.ajunews.com/view/20261222164226209"
+    ],
+    "removedVersion": null
+   },
+   "대신결제": {
+    "addedVersion": "2026122301",
+    "addedAt": "2026-12-23",
+    "sources": [
+     "https://www.newspim.com/news/view/20261222000747",
+     "https://www.kgnews.co.kr/news/article.html?no=924772",
+     "https://www.ajunews.com/view/20261222164226209"
+    ],
+    "removedVersion": null
+   },
+   "대신구매": {
+    "addedVersion": "2026122301",
+    "addedAt": "2026-12-23",
+    "sources": [
+     "https://www.newspim.com/news/view/20261222000747",
+     "https://www.kgnews.co.kr/news/article.html?no=924772",
+     "https://www.ajunews.com/view/20261222164226209"
+    ],
+    "removedVersion": null
+   },
+   "물품대금": {
+    "addedVersion": "2026122301",
+    "addedAt": "2026-12-23",
+    "sources": [
+     "https://www.newspim.com/news/view/20261222000747",
+     "https://www.kgnews.co.kr/news/article.html?no=924772",
+     "https://www.ajunews.com/view/20261222164226209"
+    ],
+    "removedVersion": null
+   },
+   "미션수익": {
+    "addedVersion": "2026122301",
+    "addedAt": "2026-12-23",
+    "sources": [
+     "https://www.newspim.com/news/view/20261222000747",
+     "https://www.kgnews.co.kr/news/article.html?no=924772",
+     "https://www.ajunews.com/view/20261222164226209"
+    ],
+    "removedVersion": null
+   },
+   "미션실패": {
+    "addedVersion": "2026122301",
+    "addedAt": "2026-12-23",
+    "sources": [
+     "https://www.newspim.com/news/view/20261222000747",
+     "https://www.kgnews.co.kr/news/article.html?no=924772",
+     "https://www.ajunews.com/view/20261222164226209"
+    ],
+    "removedVersion": null
+   },
+   "수익인증": {
+    "addedVersion": "2026122301",
+    "addedAt": "2026-12-23",
+    "sources": [
+     "https://www.newspim.com/news/view/20261222000747",
+     "https://www.kgnews.co.kr/news/article.html?no=924772",
+     "https://www.ajunews.com/view/20261222164226209"
+    ],
+    "removedVersion": null
+   },
+   "참가비": {
+    "addedVersion": "2026122301",
+    "addedAt": "2026-12-23",
+    "sources": [
+     "https://www.newspim.com/news/view/20261222000747",
+     "https://www.kgnews.co.kr/news/article.html?no=924772",
+     "https://www.ajunews.com/view/20261222164226209"
+    ],
+    "removedVersion": null
+   },
+   "추가입금": {
+    "addedVersion": "2026122301",
+    "addedAt": "2026-12-23",
+    "sources": [
+     "https://www.newspim.com/news/view/20261222000747",
+     "https://www.kgnews.co.kr/news/article.html?no=924772",
+     "https://www.ajunews.com/view/20261222164226209"
+    ],
+    "removedVersion": null
+   },
+   "팀미션": {
+    "addedVersion": "2026122301",
+    "addedAt": "2026-12-23",
+    "sources": [
+     "https://www.newspim.com/news/view/20261222000747",
+     "https://www.kgnews.co.kr/news/article.html?no=924772",
+     "https://www.ajunews.com/view/20261222164226209"
+    ],
+    "removedVersion": null
+   }
+  },
+  "NEW_NUMBER_CLAIM": {
+   "임시번호": {
+    "addedVersion": "2026122002",
+    "addedAt": "2026-12-20",
+    "sources": [
+     "https://eiec.kdi.re.kr/policy/materialView.do?num=289444",
+     "https://eiec.kdi.re.kr/policy/materialView.do?num=290851",
+     "https://www.segye.com/newsView/20261213508382"
+    ],
+    "removedVersion": null
+   },
+   "임시폰": {
+    "addedVersion": "2026122002",
+    "addedAt": "2026-12-20",
+    "sources": [
+     "https://eiec.kdi.re.kr/policy/materialView.do?num=289444",
+     "https://eiec.kdi.re.kr/policy/materialView.do?num=290851",
+     "https://www.segye.com/newsView/20261213508382"
+    ],
+    "removedVersion": null
+   }
+  },
+  "REMOTE_CONTROL": {
+   "결제정보입력": {
+    "addedVersion": "2026122002",
+    "addedAt": "2026-12-20",
+    "sources": [
+     "https://eiec.kdi.re.kr/policy/materialView.do?num=289444",
+     "https://eiec.kdi.re.kr/policy/materialView.do?num=290851",
+     "https://www.segye.com/newsView/20261213508382"
+    ],
+    "removedVersion": null
+   },
+   "관세미납": {
+    "addedVersion": "2026122002",
+    "addedAt": "2026-12-20",
+    "sources": [
+     "https://eiec.kdi.re.kr/policy/materialView.do?num=289444",
+     "https://eiec.kdi.re.kr/policy/materialView.do?num=290851",
+     "https://www.segye.com/newsView/20261213508382"
+    ],
+    "removedVersion": null
+   },
+   "내역확인": {
+    "addedVersion": "2026122002",
+    "addedAt": "2026-12-20",
+    "sources": [
+     "https://eiec.kdi.re.kr/policy/materialView.do?num=289444",
+     "https://eiec.kdi.re.kr/policy/materialView.do?num=290851",
+     "https://www.segye.com/newsView/20261213508382"
+    ],
+    "removedVersion": null
+   },
+   "배송진행불가": {
+    "addedVersion": "2026122002",
+    "addedAt": "2026-12-20",
+    "sources": [
+     "https://eiec.kdi.re.kr/policy/materialView.do?num=289444",
+     "https://eiec.kdi.re.kr/policy/materialView.do?num=290851",
+     "https://www.segye.com/newsView/20261213508382"
+    ],
+    "removedVersion": null
+   },
+   "보안모듈": {
+    "addedVersion": "2026122002",
+    "addedAt": "2026-12-20",
+    "sources": [
+     "https://eiec.kdi.re.kr/policy/materialView.do?num=289444",
+     "https://eiec.kdi.re.kr/policy/materialView.do?num=290851",
+     "https://www.segye.com/newsView/20261213508382"
+    ],
+    "removedVersion": null
+   },
+   "보안점검": {
+    "addedVersion": "2026122002",
+    "addedAt": "2026-12-20",
+    "sources": [
+     "https://eiec.kdi.re.kr/policy/materialView.do?num=289444",
+     "https://eiec.kdi.re.kr/policy/materialView.do?num=290851",
+     "https://www.segye.com/newsView/20261213508382"
+    ],
+    "removedVersion": null
+   },
+   "전용앱": {
+    "addedVersion": "2026122002",
+    "addedAt": "2026-12-20",
+    "sources": [
+     "https://eiec.kdi.re.kr/policy/materialView.do?num=289444",
+     "https://eiec.kdi.re.kr/policy/materialView.do?num=290851",
+     "https://www.segye.com/newsView/20261213508382"
+    ],
+    "removedVersion": null
+   },
+   "정보수정": {
+    "addedVersion": "2026122002",
+    "addedAt": "2026-12-20",
+    "sources": [
+     "https://eiec.kdi.re.kr/policy/materialView.do?num=289444",
+     "https://eiec.kdi.re.kr/policy/materialView.do?num=290851",
+     "https://www.segye.com/newsView/20261213508382"
+    ],
+    "removedVersion": null
+   },
+   "정보수정필요": {
+    "addedVersion": "2026122002",
+    "addedAt": "2026-12-20",
+    "sources": [
+     "https://eiec.kdi.re.kr/policy/materialView.do?num=289444",
+     "https://eiec.kdi.re.kr/policy/materialView.do?num=290851",
+     "https://www.segye.com/newsView/20261213508382"
+    ],
+    "removedVersion": null
+   },
+   "주소불일치": {
+    "addedVersion": "2026122002",
+    "addedAt": "2026-12-20",
+    "sources": [
+     "https://eiec.kdi.re.kr/policy/materialView.do?num=289444",
+     "https://eiec.kdi.re.kr/policy/materialView.do?num=290851",
+     "https://www.segye.com/newsView/20261213508382"
+    ],
+    "removedVersion": null
+   },
+   "주식거래앱": {
+    "addedVersion": "2026122002",
+    "addedAt": "2026-12-20",
+    "sources": [
+     "https://eiec.kdi.re.kr/policy/materialView.do?num=289444",
+     "https://eiec.kdi.re.kr/policy/materialView.do?num=290851",
+     "https://www.segye.com/newsView/20261213508382"
+    ],
+    "removedVersion": null
+   },
+   "pc로접속": {
+    "addedVersion": "2026122102",
+    "addedAt": "2026-12-21",
+    "sources": [
+     "https://www.kukinews.com/article/view/kuk202305030199",
+     "https://m.boannews.com/html/detail.html?idx=102322",
+     "https://www.inews24.com/view/984944"
+    ],
+    "removedVersion": null
+   },
+   "rustdesk": {
+    "addedVersion": "2026122102",
+    "addedAt": "2026-12-21",
+    "sources": [
+     "https://www.kukinews.com/article/view/kuk202305030199",
+     "https://m.boannews.com/html/detail.html?idx=102322",
+     "https://www.inews24.com/view/984944"
+    ],
+    "removedVersion": null
+   },
+   "러스트데스크": {
+    "addedVersion": "2026122102",
+    "addedAt": "2026-12-21",
+    "sources": [
+     "https://www.kukinews.com/article/view/kuk202305030199",
+     "https://m.boannews.com/html/detail.html?idx=102322",
+     "https://www.inews24.com/view/984944"
+    ],
+    "removedVersion": null
+   },
+   "알서포트": {
+    "addedVersion": "2026122102",
+    "addedAt": "2026-12-21",
+    "sources": [
+     "https://www.kukinews.com/article/view/kuk202305030199",
+     "https://m.boannews.com/html/detail.html?idx=102322",
+     "https://www.inews24.com/view/984944"
+    ],
+    "removedVersion": null
+   },
+   "알지뷰어": {
+    "addedVersion": "2026122102",
+    "addedAt": "2026-12-21",
+    "sources": [
+     "https://www.kukinews.com/article/view/kuk202305030199",
+     "https://m.boannews.com/html/detail.html?idx=102322",
+     "https://www.inews24.com/view/984944"
+    ],
+    "removedVersion": null
+   },
+   "원격지원": {
+    "addedVersion": "2026122102",
+    "addedAt": "2026-12-21",
+    "sources": [
+     "https://www.kukinews.com/article/view/kuk202305030199",
+     "https://m.boannews.com/html/detail.html?idx=102322",
+     "https://www.inews24.com/view/984944"
+    ],
+    "removedVersion": null
+   },
+   "컴퓨터로접속": {
+    "addedVersion": "2026122102",
+    "addedAt": "2026-12-21",
+    "sources": [
+     "https://www.kukinews.com/article/view/kuk202305030199",
+     "https://m.boannews.com/html/detail.html?idx=102322",
+     "https://www.inews24.com/view/984944"
+    ],
+    "removedVersion": null
+   },
+   "프로그램설치": {
+    "addedVersion": "2026122102",
+    "addedAt": "2026-12-21",
+    "sources": [
+     "https://www.kukinews.com/article/view/kuk202305030199",
+     "https://m.boannews.com/html/detail.html?idx=102322",
+     "https://www.inews24.com/view/984944"
+    ],
+    "removedVersion": null
+   }
+  },
+  "URGENCY": {
+   "납부바랍": {
+    "addedVersion": "2026122002",
+    "addedAt": "2026-12-20",
+    "sources": [
+     "https://eiec.kdi.re.kr/policy/materialView.do?num=289444",
+     "https://eiec.kdi.re.kr/policy/materialView.do?num=290851",
+     "https://www.segye.com/newsView/20261213508382"
+    ],
+    "removedVersion": null
+   },
+   "누구에게도알리지": {
+    "addedVersion": "2026122002",
+    "addedAt": "2026-12-20",
+    "sources": [
+     "https://eiec.kdi.re.kr/policy/materialView.do?num=289444",
+     "https://eiec.kdi.re.kr/policy/materialView.do?num=290851",
+     "https://www.segye.com/newsView/20261213508382"
+    ],
+    "removedVersion": null
+   },
+   "비밀로하": {
+    "addedVersion": "2026122002",
+    "addedAt": "2026-12-20",
+    "sources": [
+     "https://eiec.kdi.re.kr/policy/materialView.do?num=289444",
+     "https://eiec.kdi.re.kr/policy/materialView.do?num=290851",
+     "https://www.segye.com/newsView/20261213508382"
+    ],
+    "removedVersion": null
+   },
+   "아무에게도알리지": {
+    "addedVersion": "2026122002",
+    "addedAt": "2026-12-20",
+    "sources": [
+     "https://eiec.kdi.re.kr/policy/materialView.do?num=289444",
+     "https://eiec.kdi.re.kr/policy/materialView.do?num=290851",
+     "https://www.segye.com/newsView/20261213508382"
+    ],
+    "removedVersion": null
+   },
+   "즉시납부": {
+    "addedVersion": "2026122002",
+    "addedAt": "2026-12-20",
+    "sources": [
+     "https://eiec.kdi.re.kr/policy/materialView.do?num=289444",
+     "https://eiec.kdi.re.kr/policy/materialView.do?num=290851",
+     "https://www.segye.com/newsView/20261213508382"
+    ],
+    "removedVersion": null
+   },
+   "만회하려면": {
+    "addedVersion": "2026122301",
+    "addedAt": "2026-12-23",
+    "sources": [
+     "https://www.newspim.com/news/view/20261222000747",
+     "https://www.kgnews.co.kr/news/article.html?no=924772",
+     "https://www.ajunews.com/view/20261222164226209"
+    ],
+    "removedVersion": null
+   },
+   "미션마감": {
+    "addedVersion": "2026122301",
+    "addedAt": "2026-12-23",
+    "sources": [
+     "https://www.newspim.com/news/view/20261222000747",
+     "https://www.kgnews.co.kr/news/article.html?no=924772",
+     "https://www.ajunews.com/view/20261222164226209"
+    ],
+    "removedVersion": null
+   }
+  }
+ },
+ "callTerms": {
+  "CREDENTIALS": {
+   "승인코드": {
+    "addedVersion": "2026122102",
+    "addedAt": "2026-12-21",
+    "sources": [
+     "https://www.kukinews.com/article/view/kuk202305030199",
+     "https://m.boannews.com/html/detail.html?idx=102322",
+     "https://www.inews24.com/view/984944"
+    ],
+    "removedVersion": null
+   },
+   "확인코드": {
+    "addedVersion": "2026122102",
+    "addedAt": "2026-12-21",
+    "sources": [
+     "https://www.kukinews.com/article/view/kuk202305030199",
+     "https://m.boannews.com/html/detail.html?idx=102322",
+     "https://www.inews24.com/view/984944"
+    ],
+    "removedVersion": null
+   }
+  },
+  "REMOTE_APP": {
+   "PC 켜": {
+    "addedVersion": "2026122102",
+    "addedAt": "2026-12-21",
+    "sources": [
+     "https://www.kukinews.com/article/view/kuk202305030199",
+     "https://m.boannews.com/html/detail.html?idx=102322",
+     "https://www.inews24.com/view/984944"
+    ],
+    "removedVersion": null
+   },
+   "러스트데스크": {
+    "addedVersion": "2026122102",
+    "addedAt": "2026-12-21",
+    "sources": [
+     "https://www.kukinews.com/article/view/kuk202305030199",
+     "https://m.boannews.com/html/detail.html?idx=102322",
+     "https://www.inews24.com/view/984944"
+    ],
+    "removedVersion": null
+   },
+   "아이피 주소": {
+    "addedVersion": "2026122102",
+    "addedAt": "2026-12-21",
+    "sources": [
+     "https://www.kukinews.com/article/view/kuk202305030199",
+     "https://m.boannews.com/html/detail.html?idx=102322",
+     "https://www.inews24.com/view/984944"
+    ],
+    "removedVersion": null
+   },
+   "알서포트": {
+    "addedVersion": "2026122102",
+    "addedAt": "2026-12-21",
+    "sources": [
+     "https://www.kukinews.com/article/view/kuk202305030199",
+     "https://m.boannews.com/html/detail.html?idx=102322",
+     "https://www.inews24.com/view/984944"
+    ],
+    "removedVersion": null
+   },
+   "알지뷰어": {
+    "addedVersion": "2026122102",
+    "addedAt": "2026-12-21",
+    "sources": [
+     "https://www.kukinews.com/article/view/kuk202305030199",
+     "https://m.boannews.com/html/detail.html?idx=102322",
+     "https://www.inews24.com/view/984944"
+    ],
+    "removedVersion": null
+   },
+   "원격 지원": {
+    "addedVersion": "2026122102",
+    "addedAt": "2026-12-21",
+    "sources": [
+     "https://www.kukinews.com/article/view/kuk202305030199",
+     "https://m.boannews.com/html/detail.html?idx=102322",
+     "https://www.inews24.com/view/984944"
+    ],
+    "removedVersion": null
+   },
+   "인터넷 주소": {
+    "addedVersion": "2026122102",
+    "addedAt": "2026-12-21",
+    "sources": [
+     "https://www.kukinews.com/article/view/kuk202305030199",
+     "https://m.boannews.com/html/detail.html?idx=102322",
+     "https://www.inews24.com/view/984944"
+    ],
+    "removedVersion": null
+   },
+   "주소를 불러": {
+    "addedVersion": "2026122102",
+    "addedAt": "2026-12-21",
+    "sources": [
+     "https://www.kukinews.com/article/view/kuk202305030199",
+     "https://m.boannews.com/html/detail.html?idx=102322",
+     "https://www.inews24.com/view/984944"
+    ],
+    "removedVersion": null
+   },
+   "주소창": {
+    "addedVersion": "2026122102",
+    "addedAt": "2026-12-21",
+    "sources": [
+     "https://www.kukinews.com/article/view/kuk202305030199",
+     "https://m.boannews.com/html/detail.html?idx=102322",
+     "https://www.inews24.com/view/984944"
+    ],
+    "removedVersion": null
+   },
+   "컴퓨터 켜": {
+    "addedVersion": "2026122102",
+    "addedAt": "2026-12-21",
+    "sources": [
+     "https://www.kukinews.com/article/view/kuk202305030199",
+     "https://m.boannews.com/html/detail.html?idx=102322",
+     "https://www.inews24.com/view/984944"
+    ],
+    "removedVersion": null
+   },
+   "컴퓨터를 켜": {
+    "addedVersion": "2026122102",
+    "addedAt": "2026-12-21",
+    "sources": [
+     "https://www.kukinews.com/article/view/kuk202305030199",
+     "https://m.boannews.com/html/detail.html?idx=102322",
+     "https://www.inews24.com/view/984944"
+    ],
+    "removedVersion": null
+   },
+   "프로그램 설치": {
+    "addedVersion": "2026122102",
+    "addedAt": "2026-12-21",
+    "sources": [
+     "https://www.kukinews.com/article/view/kuk202305030199",
+     "https://m.boannews.com/html/detail.html?idx=102322",
+     "https://www.inews24.com/view/984944"
+    ],
+    "removedVersion": null
+   },
+   "프로그램을 설치": {
+    "addedVersion": "2026122102",
+    "addedAt": "2026-12-21",
+    "sources": [
+     "https://www.kukinews.com/article/view/kuk202305030199",
+     "https://m.boannews.com/html/detail.html?idx=102322",
+     "https://www.inews24.com/view/984944"
+    ],
+    "removedVersion": null
+   },
+   "피시 켜": {
+    "addedVersion": "2026122102",
+    "addedAt": "2026-12-21",
+    "sources": [
+     "https://www.kukinews.com/article/view/kuk202305030199",
+     "https://m.boannews.com/html/detail.html?idx=102322",
+     "https://www.inews24.com/view/984944"
+    ],
+    "removedVersion": null
+   },
+   "화면 공유": {
+    "addedVersion": "2026122102",
+    "addedAt": "2026-12-21",
+    "sources": [
+     "https://www.kukinews.com/article/view/kuk202305030199",
+     "https://m.boannews.com/html/detail.html?idx=102322",
+     "https://www.inews24.com/view/984944"
+    ],
+    "removedVersion": null
+   }
+  },
+  "ADVANCE_FEE": {
+   "대리구매": {
+    "addedVersion": "2026122301",
+    "addedAt": "2026-12-23",
+    "sources": [
+     "https://www.newspim.com/news/view/20261222000747",
+     "https://www.kgnews.co.kr/news/article.html?no=924772",
+     "https://www.ajunews.com/view/20261222164226209"
+    ],
+    "removedVersion": null
+   },
+   "대신결제": {
+    "addedVersion": "2026122301",
+    "addedAt": "2026-12-23",
+    "sources": [
+     "https://www.newspim.com/news/view/20261222000747",
+     "https://www.kgnews.co.kr/news/article.html?no=924772",
+     "https://www.ajunews.com/view/20261222164226209"
+    ],
+    "removedVersion": null
+   },
+   "대신구매": {
+    "addedVersion": "2026122301",
+    "addedAt": "2026-12-23",
+    "sources": [
+     "https://www.newspim.com/news/view/20261222000747",
+     "https://www.kgnews.co.kr/news/article.html?no=924772",
+     "https://www.ajunews.com/view/20261222164226209"
+    ],
+    "removedVersion": null
+   },
+   "물품대금먼저": {
+    "addedVersion": "2026122301",
+    "addedAt": "2026-12-23",
+    "sources": [
+     "https://www.newspim.com/news/view/20261222000747",
+     "https://www.kgnews.co.kr/news/article.html?no=924772",
+     "https://www.ajunews.com/view/20261222164226209"
+    ],
+    "removedVersion": null
+   },
+   "물품대금을먼저": {
+    "addedVersion": "2026122301",
+    "addedAt": "2026-12-23",
+    "sources": [
+     "https://www.newspim.com/news/view/20261222000747",
+     "https://www.kgnews.co.kr/news/article.html?no=924772",
+     "https://www.ajunews.com/view/20261222164226209"
+    ],
+    "removedVersion": null
+   },
+   "미션수익": {
+    "addedVersion": "2026122301",
+    "addedAt": "2026-12-23",
+    "sources": [
+     "https://www.newspim.com/news/view/20261222000747",
+     "https://www.kgnews.co.kr/news/article.html?no=924772",
+     "https://www.ajunews.com/view/20261222164226209"
+    ],
+    "removedVersion": null
+   },
+   "미션실패": {
+    "addedVersion": "2026122301",
+    "addedAt": "2026-12-23",
+    "sources": [
+     "https://www.newspim.com/news/view/20261222000747",
+     "https://www.kgnews.co.kr/news/article.html?no=924772",
+     "https://www.ajunews.com/view/20261222164226209"
+    ],
+    "removedVersion": null
+   },
+   "선입금": {
+    "addedVersion": "2026122301",
+    "addedAt": "2026-12-23",
+    "sources": [
+     "https://www.newspim.com/news/view/20261222000747",
+     "https://www.kgnews.co.kr/news/article.html?no=924772",
+     "https://www.ajunews.com/view/20261222164226209"
+    ],
+    "removedVersion": null
+   },
+   "식사비와함께정산": {
+    "addedVersion": "2026122301",
+    "addedAt": "2026-12-23",
+    "sources": [
+     "https://www.newspim.com/news/view/20261222000747",
+     "https://www.kgnews.co.kr/news/article.html?no=924772",
+     "https://www.ajunews.com/view/20261222164226209"
+    ],
+    "removedVersion": null
+   },
+   "정산해드리겠": {
+    "addedVersion": "2026122301",
+    "addedAt": "2026-12-23",
+    "sources": [
+     "https://www.newspim.com/news/view/20261222000747",
+     "https://www.kgnews.co.kr/news/article.html?no=924772",
+     "https://www.ajunews.com/view/20261222164226209"
+    ],
+    "removedVersion": null
+   },
+   "참가비": {
+    "addedVersion": "2026122301",
+    "addedAt": "2026-12-23",
+    "sources": [
+     "https://www.newspim.com/news/view/20261222000747",
+     "https://www.kgnews.co.kr/news/article.html?no=924772",
+     "https://www.ajunews.com/view/20261222164226209"
+    ],
+    "removedVersion": null
+   }
+  },
+  "INSTITUTION": {
+   "군부대": {
+    "addedVersion": "2026122301",
+    "addedAt": "2026-12-23",
+    "sources": [
+     "https://www.newspim.com/news/view/20261222000747",
+     "https://www.kgnews.co.kr/news/article.html?no=924772",
+     "https://www.ajunews.com/view/20261222164226209"
+    ],
+    "removedVersion": null
+   },
+   "군청직원": {
+    "addedVersion": "2026122301",
+    "addedAt": "2026-12-23",
+    "sources": [
+     "https://www.newspim.com/news/view/20261222000747",
+     "https://www.kgnews.co.kr/news/article.html?no=924772",
+     "https://www.ajunews.com/view/20261222164226209"
+    ],
+    "removedVersion": null
+   },
+   "부대행정": {
+    "addedVersion": "2026122301",
+    "addedAt": "2026-12-23",
+    "sources": [
+     "https://www.newspim.com/news/view/20261222000747",
+     "https://www.kgnews.co.kr/news/article.html?no=924772",
+     "https://www.ajunews.com/view/20261222164226209"
+    ],
+    "removedVersion": null
+   },
+   "수의계약": {
+    "addedVersion": "2026122301",
+    "addedAt": "2026-12-23",
+    "sources": [
+     "https://www.newspim.com/news/view/20261222000747",
+     "https://www.kgnews.co.kr/news/article.html?no=924772",
+     "https://www.ajunews.com/view/20261222164226209"
+    ],
+    "removedVersion": null
+   },
+   "행정점검": {
+    "addedVersion": "2026122301",
+    "addedAt": "2026-12-23",
+    "sources": [
+     "https://www.newspim.com/news/view/20261222000747",
+     "https://www.kgnews.co.kr/news/article.html?no=924772",
+     "https://www.ajunews.com/view/20261222164226209"
+    ],
+    "removedVersion": null
+   }
+  },
+  "URGENCY": {
+   "다른팀원": {
+    "addedVersion": "2026122301",
+    "addedAt": "2026-12-23",
+    "sources": [
+     "https://www.newspim.com/news/view/20261222000747",
+     "https://www.kgnews.co.kr/news/article.html?no=924772",
+     "https://www.ajunews.com/view/20261222164226209"
+    ],
+    "removedVersion": null
+   },
+   "만회하려면": {
+    "addedVersion": "2026122301",
+    "addedAt": "2026-12-23",
+    "sources": [
+     "https://www.newspim.com/news/view/20261222000747",
+     "https://www.kgnews.co.kr/news/article.html?no=924772",
+     "https://www.ajunews.com/view/20261222164226209"
+    ],
+    "removedVersion": null
+   }
+  }
+ }
+}
