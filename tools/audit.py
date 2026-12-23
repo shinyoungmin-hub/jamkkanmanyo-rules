@@ -28,7 +28,7 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 RULES = ROOT / "rules"
 LEDGER = ROOT / "meta" / "term_ledger.json"
 
-ADD_LIMIT_TOTAL = 100      # 서버: 새로 더한 문구 ≤ 100
+ADD_LIMIT_TOTAL = 100      # 서버: 새로 더한 문구 ≤ 100 (150 상향 요청됨 — 서버 코드가 바뀐 뒤에만 150으로)
 REMOVE_LIMIT = 30          # 서버: 뺀 문구 ≤ 30
 ADD_KIND_LIMIT = 150
 CALL_KIND_LIMIT = 60

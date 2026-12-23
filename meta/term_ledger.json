@@ -62,7 +62,7 @@
      "https://eiec.kdi.re.kr/policy/materialView.do?num=290851",
      "https://www.segye.com/newsView/20261213508382"
     ],
-    "removedVersion": null
+    "removedVersion": "2026122302"
    }
   },
   "INSTITUTION_IMPERSONATION": {
@@ -144,7 +144,7 @@
      "https://eiec.kdi.re.kr/policy/materialView.do?num=290851",
      "https://www.segye.com/newsView/20261213508382"
     ],
-    "removedVersion": null
+    "removedVersion": "2026122302"
    },
    "범칙금미납": {
     "addedVersion": "2026122002",
@@ -214,7 +214,7 @@
      "https://eiec.kdi.re.kr/policy/materialView.do?num=290851",
      "https://www.segye.com/newsView/20261213508382"
     ],
-    "removedVersion": null
+    "removedVersion": "2026122302"
    },
    "중수청": {
     "addedVersion": "2026122002",
@@ -314,7 +314,7 @@
      "https://www.kgnews.co.kr/news/article.html?no=924772",
      "https://www.ajunews.com/view/20261222164226209"
     ],
-    "removedVersion": null
+    "removedVersion": "2026122302"
    },
    "행정점검": {
     "addedVersion": "2026122301",
@@ -346,7 +346,7 @@
      "https://eiec.kdi.re.kr/policy/materialView.do?num=290851",
      "https://www.segye.com/newsView/20261213508382"
     ],
-    "removedVersion": null
+    "removedVersion": "2026122302"
    },
    "등기우편확인": {
     "addedVersion": "2026122002",
@@ -356,7 +356,7 @@
      "https://eiec.kdi.re.kr/policy/materialView.do?num=290851",
      "https://www.segye.com/newsView/20261213508382"
     ],
-    "removedVersion": null
+    "removedVersion": "2026122302"
    },
    "모바일부고": {
     "addedVersion": "2026122002",
@@ -366,7 +366,7 @@
      "https://eiec.kdi.re.kr/policy/materialView.do?num=290851",
      "https://www.segye.com/newsView/20261213508382"
     ],
-    "removedVersion": null
+    "removedVersion": "2026122302"
    },
    "모바일청첩장": {
     "addedVersion": "2026122002",
@@ -376,7 +376,7 @@
      "https://eiec.kdi.re.kr/policy/materialView.do?num=290851",
      "https://www.segye.com/newsView/20261213508382"
     ],
-    "removedVersion": null
+    "removedVersion": "2026122302"
    },
    "우편물확인": {
     "addedVersion": "2026122002",
@@ -508,7 +508,7 @@
      "https://www.kgnews.co.kr/news/article.html?no=924772",
      "https://www.ajunews.com/view/20261222164226209"
     ],
-    "removedVersion": null
+    "removedVersion": "2026122302"
    }
   },
   "MONEY_REQUEST": {
@@ -530,7 +530,7 @@
      "https://eiec.kdi.re.kr/policy/materialView.do?num=290851",
      "https://www.segye.com/newsView/20261213508382"
     ],
-    "removedVersion": null
+    "removedVersion": "2026122302"
    },
    "대출한도": {
     "addedVersion": "2026122002",
@@ -540,7 +540,7 @@
      "https://eiec.kdi.re.kr/policy/materialView.do?num=290851",
      "https://www.segye.com/newsView/20261213508382"
     ],
-    "removedVersion": null
+    "removedVersion": "2026122302"
    },
    "대환대출": {
     "addedVersion": "2026122002",
@@ -550,7 +550,7 @@
      "https://eiec.kdi.re.kr/policy/materialView.do?num=290851",
      "https://www.segye.com/newsView/20261213508382"
     ],
-    "removedVersion": null
+    "removedVersion": "2026122302"
    },
    "상품권구매": {
     "addedVersion": "2026122002",
@@ -560,7 +560,7 @@
      "https://eiec.kdi.re.kr/policy/materialView.do?num=290851",
      "https://www.segye.com/newsView/20261213508382"
     ],
-    "removedVersion": null
+    "removedVersion": "2026122302"
    },
    "선입금": {
     "addedVersion": "2026122002",
@@ -721,6 +721,69 @@
      "https://www.ajunews.com/view/20261222164226209"
     ],
     "removedVersion": null
+   },
+   "계정해제비용": {
+    "addedVersion": "2026122302",
+    "addedAt": "2026-12-23",
+    "sources": [
+     "https://www.wikitree.co.kr/articles/1175438",
+     "https://www.ytn.co.kr/_ln/0102_202612131231543136"
+    ],
+    "removedVersion": null
+   },
+   "고수익코인": {
+    "addedVersion": "2026122302",
+    "addedAt": "2026-12-23",
+    "sources": [
+     "https://www.wikitree.co.kr/articles/1175438",
+     "https://www.ytn.co.kr/_ln/0102_202612131231543136"
+    ],
+    "removedVersion": null
+   },
+   "내가쓰는거래소": {
+    "addedVersion": "2026122302",
+    "addedAt": "2026-12-23",
+    "sources": [
+     "https://www.wikitree.co.kr/articles/1175438",
+     "https://www.ytn.co.kr/_ln/0102_202612131231543136"
+    ],
+    "removedVersion": null
+   },
+   "보조금으로환급": {
+    "addedVersion": "2026122302",
+    "addedAt": "2026-12-23",
+    "sources": [
+     "https://www.wikitree.co.kr/articles/1175438",
+     "https://www.ytn.co.kr/_ln/0102_202612131231543136"
+    ],
+    "removedVersion": null
+   },
+   "차익거래": {
+    "addedVersion": "2026122302",
+    "addedAt": "2026-12-23",
+    "sources": [
+     "https://www.wikitree.co.kr/articles/1175438",
+     "https://www.ytn.co.kr/_ln/0102_202612131231543136"
+    ],
+    "removedVersion": null
+   },
+   "출금수수료입금": {
+    "addedVersion": "2026122302",
+    "addedAt": "2026-12-23",
+    "sources": [
+     "https://www.wikitree.co.kr/articles/1175438",
+     "https://www.ytn.co.kr/_ln/0102_202612131231543136"
+    ],
+    "removedVersion": null
+   },
+   "환급대행": {
+    "addedVersion": "2026122302",
+    "addedAt": "2026-12-23",
+    "sources": [
+     "https://www.wikitree.co.kr/articles/1175438",
+     "https://www.ytn.co.kr/_ln/0102_202612131231543136"
+    ],
+    "removedVersion": null
    }
   },
   "NEW_NUMBER_CLAIM": {
@@ -834,7 +897,7 @@
      "https://eiec.kdi.re.kr/policy/materialView.do?num=290851",
      "https://www.segye.com/newsView/20261213508382"
     ],
-    "removedVersion": null
+    "removedVersion": "2026122302"
    },
    "주소불일치": {
     "addedVersion": "2026122002",
@@ -914,7 +977,7 @@
      "https://m.boannews.com/html/detail.html?idx=102322",
      "https://www.inews24.com/view/984944"
     ],
-    "removedVersion": null
+    "removedVersion": "2026122302"
    },
    "컴퓨터로접속": {
     "addedVersion": "2026122102",
@@ -1005,6 +1068,15 @@
      "https://www.newspim.com/news/view/20261222000747",
      "https://www.kgnews.co.kr/news/article.html?no=924772",
      "https://www.ajunews.com/view/20261222164226209"
+    ],
+    "removedVersion": "2026122302"
+   },
+   "투자금동결": {
+    "addedVersion": "2026122302",
+    "addedAt": "2026-12-23",
+    "sources": [
+     "https://www.wikitree.co.kr/articles/1175438",
+     "https://www.ytn.co.kr/_ln/0102_202612131231543136"
     ],
     "removedVersion": null
    }
@@ -1295,6 +1367,69 @@
      "https://www.ajunews.com/view/20261222164226209"
     ],
     "removedVersion": null
+   },
+   "계정해제비용": {
+    "addedVersion": "2026122302",
+    "addedAt": "2026-12-23",
+    "sources": [
+     "https://www.wikitree.co.kr/articles/1175438",
+     "https://www.ytn.co.kr/_ln/0102_202612131231543136"
+    ],
+    "removedVersion": null
+   },
+   "보조금으로환급": {
+    "addedVersion": "2026122302",
+    "addedAt": "2026-12-23",
+    "sources": [
+     "https://www.wikitree.co.kr/articles/1175438",
+     "https://www.ytn.co.kr/_ln/0102_202612131231543136"
+    ],
+    "removedVersion": null
+   },
+   "보증금을먼저": {
+    "addedVersion": "2026122302",
+    "addedAt": "2026-12-23",
+    "sources": [
+     "https://www.wikitree.co.kr/articles/1175438",
+     "https://www.ytn.co.kr/_ln/0102_202612131231543136"
+    ],
+    "removedVersion": null
+   },
+   "세금을먼저": {
+    "addedVersion": "2026122302",
+    "addedAt": "2026-12-23",
+    "sources": [
+     "https://www.wikitree.co.kr/articles/1175438",
+     "https://www.ytn.co.kr/_ln/0102_202612131231543136"
+    ],
+    "removedVersion": null
+   },
+   "제휴업체장비": {
+    "addedVersion": "2026122302",
+    "addedAt": "2026-12-23",
+    "sources": [
+     "https://www.wikitree.co.kr/articles/1175438",
+     "https://www.ytn.co.kr/_ln/0102_202612131231543136"
+    ],
+    "removedVersion": null
+   },
+   "출금수수료": {
+    "addedVersion": "2026122302",
+    "addedAt": "2026-12-23",
+    "sources": [
+     "https://www.wikitree.co.kr/articles/1175438",
+     "https://www.ytn.co.kr/_ln/0102_202612131231543136"
+    ],
+    "removedVersion": null
+   },
+   "환급대행": {
+    "addedVersion": "2026122302",
+    "addedAt": "2026-12-23",
+    "sources": [
+     "https://www.wikitree.co.kr/articles/1175438",
+     "https://www.ytn.co.kr/_ln/0102_202612131231543136"
+    ],
+    "removedVersion": null
    }
   },
   "INSTITUTION": {
@@ -1367,6 +1502,53 @@
      "https://www.newspim.com/news/view/20261222000747",
      "https://www.kgnews.co.kr/news/article.html?no=924772",
      "https://www.ajunews.com/view/20261222164226209"
+    ],
+    "removedVersion": null
+   },
+   "계정이정지": {
+    "addedVersion": "2026122302",
+    "addedAt": "2026-12-23",
+    "sources": [
+     "https://www.wikitree.co.kr/articles/1175438",
+     "https://www.ytn.co.kr/_ln/0102_202612131231543136"
+    ],
+    "removedVersion": null
+   },
+   "투자금이동결": {
+    "addedVersion": "2026122302",
+    "addedAt": "2026-12-23",
+    "sources": [
+     "https://www.wikitree.co.kr/articles/1175438",
+     "https://www.ytn.co.kr/_ln/0102_202612131231543136"
+    ],
+    "removedVersion": null
+   }
+  },
+  "LOAN_BAIT": {
+   "고수익코인": {
+    "addedVersion": "2026122302",
+    "addedAt": "2026-12-23",
+    "sources": [
+     "https://www.wikitree.co.kr/articles/1175438",
+     "https://www.ytn.co.kr/_ln/0102_202612131231543136"
+    ],
+    "removedVersion": null
+   },
+   "내가쓰는거래소": {
+    "addedVersion": "2026122302",
+    "addedAt": "2026-12-23",
+    "sources": [
+     "https://www.wikitree.co.kr/articles/1175438",
+     "https://www.ytn.co.kr/_ln/0102_202612131231543136"
+    ],
+    "removedVersion": null
+   },
+   "차익거래": {
+    "addedVersion": "2026122302",
+    "addedAt": "2026-12-23",
+    "sources": [
+     "https://www.wikitree.co.kr/articles/1175438",
+     "https://www.ytn.co.kr/_ln/0102_202612131231543136"
     ],
     "removedVersion": null
    }

@@ -1,0 +1,524 @@
+{
+  "version": 2026122302,
+  "publishedAt": "2026-12-23",
+  "addTerms": {
+    "INSTITUTION_IMPERSONATION": [
+      "공소청",
+      "중수청",
+      "신용정보원",
+      "자산검수",
+      "자산검증",
+      "국가가관리",
+      "위임장과신분증",
+      "신분증과위임장",
+      "교통민원24",
+      "과속단속",
+      "범칙금미납",
+      "과태료납부안내",
+      "등기미수령",
+      "집행관",
+      "환급대상자",
+      "공제누락",
+      "환급금지급",
+      "통관보류",
+      "군부대",
+      "군청직원",
+      "수의계약",
+      "행정점검",
+      "관공서라직접"
+    ],
+    "REMOTE_CONTROL": [
+      "배송진행불가",
+      "정보수정",
+      "주소불일치",
+      "관세미납",
+      "결제정보입력",
+      "보안모듈",
+      "보안점검",
+      "주식거래앱",
+      "전용앱",
+      "내역확인",
+      "알서포트",
+      "러스트데스크",
+      "rustdesk",
+      "알지뷰어",
+      "프로그램설치",
+      "컴퓨터로접속",
+      "pc로접속"
+    ],
+    "MONEY_REQUEST": [
+      "구매실적",
+      "선입금",
+      "신용점수상향",
+      "수익보장",
+      "손실회복",
+      "합의금",
+      "작전주",
+      "물품대금",
+      "대리구매",
+      "대신구매",
+      "대신결제",
+      "참가비",
+      "미션수익",
+      "수익인증",
+      "미션실패",
+      "추가입금",
+      "팀미션",
+      "내가쓰는거래소",
+      "차익거래",
+      "고수익코인",
+      "출금수수료입금",
+      "계정해제비용",
+      "환급대행",
+      "보조금으로환급"
+    ],
+    "URGENCY": [
+      "누구에게도알리지",
+      "아무에게도알리지",
+      "비밀로하",
+      "즉시납부",
+      "납부바랍",
+      "만회하려면",
+      "투자금동결"
+    ],
+    "AUTH_CODE": [
+      "신분증사진",
+      "신분증촬영",
+      "신분증을찍",
+      "주민등록번호"
+    ],
+    "DEVICE_BROKEN": [
+      "보험금신청"
+    ],
+    "NEW_NUMBER_CLAIM": [
+      "임시폰",
+      "임시번호"
+    ],
+    "MESSENGER_CONTEXT": [
+      "리딩방",
+      "비공개프로젝트",
+      "국외발신",
+      "국제발신",
+      "단체방초대"
+    ],
+    "LURE_TOPIC": [
+      "우편물확인",
+      "구속영장",
+      "재택부업",
+      "부업알바",
+      "고수익부업",
+      "고수익알바",
+      "꿀알바",
+      "단기알바모집"
+    ]
+  },
+  "removeTerms": {},
+  "sources": [
+    {
+      "title": "금감원 소비자경보 2026-28호 주민센터 직원 사칭 보이스피싱 (2026-11-13)",
+      "url": "https://eiec.kdi.re.kr/policy/materialView.do?num=289444"
+    },
+    {
+      "title": "금감원 소비자경보 2026-29호 증권사 사칭 가짜 주식거래 앱 (2026-12-08)",
+      "url": "https://eiec.kdi.re.kr/policy/materialView.do?num=290851"
+    },
+    {
+      "title": "금감원 소비자경보 2026-30호 택배·교통범칙금 사칭 스미싱 (2026-12-13)",
+      "url": "https://www.segye.com/newsView/20261213508382"
+    },
+    {
+      "title": "제주경찰청 교통과태료 사칭 스미싱 1,080만원 피해 (2026-12-16)",
+      "url": "https://www.news1.kr/local/jeju/6388528"
+    },
+    {
+      "title": "금감원 소비자경보 상품권 구매실적 대출 사기 (2026-08-10)",
+      "url": "https://m.news.nate.com/view/20260809n05217"
+    },
+    {
+      "title": "연말정산 환급 사칭 스미싱 (2026-11)",
+      "url": "https://tilnote.io/en/pages/6af3a4573f50d40607ec3962"
+    },
+    {
+      "title": "Voice Phishing Gang Arrested for Stealing 3.1 Billion Won Using Fake Arrest Warrants (SBS, 2026-10-26)",
+      "url": "https://news.sbs.co.kr/english/endPagePrintPopup.do?news_id=N1008815120"
+    },
+    {
+      "title": "보이스피싱 피해액 1조2578억 (아이뉴스24, 경찰청 자료)",
+      "url": "https://www.inews24.com/view/2008688"
+    },
+    {
+      "title": "경찰청 국가수사본부, '해외결제 승인' 미끼 문자 주의 (쿠키뉴스 2023-05-03)",
+      "url": "https://www.kukinews.com/article/view/kuk202305030199"
+    },
+    {
+      "title": "이스트시큐리티 ESRC, 해외결제 위장 스미싱 IP 주소 접속 유도 (보안뉴스)",
+      "url": "https://m.boannews.com/html/detail.html?idx=102322"
+    },
+    {
+      "title": "금감원, 원격지원 프로그램 악용 신종 파밍 주의 (아이뉴스24)",
+      "url": "https://www.inews24.com/view/984944"
+    },
+    {
+      "title": "'교통 과태료 문자' 눌렀더니 1080만원이 감쪽같이 사라졌다 (뉴스1, 2026-12-16)",
+      "url": "https://www.news1.kr/local/jeju/6388528"
+    },
+    {
+      "title": "삼성화재 업무별 콜센터 안내",
+      "url": "https://www.samsungfire.com/customer/P_P06_02_02_007.html"
+    },
+    {
+      "title": "교보생명 홈페이지 (고객센터 1588-1001)",
+      "url": "https://www.kyobo.com/"
+    },
+    {
+      "title": "한화생명 사고보험금 안내 (대표전화 1588-6363)",
+      "url": "https://www.hanwhalife.com/main/myPage/insurance/accident/accidentInfo/MY_INAPAAP_P10000.do"
+    },
+    {
+      "title": "현대해상 홈페이지 (대표콜센터 1588-5656)",
+      "url": "https://www.hi.co.kr/"
+    },
+    {
+      "title": "DB손해보험 긴급출동 (고객센터 1588-0100)",
+      "url": "https://m.idbins.com/FMCLAV5412.do"
+    },
+    {
+      "title": "메리츠화재 보험금 청구 안내문 (1566-7711)",
+      "url": "https://cmdown.meritzfire.com/manager/cm/document/supply.pdf"
+    },
+    {
+      "title": "KB증권 고객센터 전화상담 안내",
+      "url": "https://www.kbsec.com/go.able?linkcd=m06060000"
+    },
+    {
+      "title": "미래에셋증권 고객지원/ARS센터",
+      "url": "https://securities.miraeasset.com/hki/hki3016/n01.do"
+    },
+    {
+      "title": "한국투자증권 고객센터 (1544-5000)",
+      "url": "https://www.trueetn.com/main/mall/opentrustwrap/WrapInfo.jsp?cmd=TF02eb010100&category=K"
+    },
+    {
+      "title": "T world ARS 상담 안내",
+      "url": "https://m.tworld.co.kr/customer/svc-info/service/detail?code=C00038"
+    },
+    {
+      "title": "와이즈유저 사업자 고객센터(이동전화)",
+      "url": "https://www.wiseuser.go.kr/square.do?boardtypecode=5900&boardno=6486"
+    },
+    {
+      "title": "한국통신사업자연합회 통신사업자 민원전화번호",
+      "url": "https://www.ktoa.or.kr/ko/civil-complaint/communication/contents"
+    },
+    {
+      "title": "LG유플러스 고객센터 안내",
+      "url": "https://m.lguplus.com/support/service/ars"
+    },
+    {
+      "title": "뉴스핌: 경찰, 신종피싱 1357명 검거 (2026-12-22)",
+      "url": "https://www.newspim.com/news/view/20261222000747"
+    },
+    {
+      "title": "경기신문: 골드바로 받고 유령법인으로 세탁…신종피싱 1357명 검거 (2026-12-22)",
+      "url": "https://www.kgnews.co.kr/news/article.html?no=924772"
+    },
+    {
+      "title": "아주경제 기고: \"사장님, 군청인데요\" 단체 예약 노쇼 사기 (2026-12-22)",
+      "url": "https://www.ajunews.com/view/20261222164226209"
+    },
+    {
+      "title": "경향신문: 군부대 사칭 노쇼 사기 조직 9명 검거 (2026-11-13)",
+      "url": "https://www.khan.co.kr/article/202611131131001/"
+    },
+    {
+      "title": "이투데이: 고수익 부업 가장 팀미션 사기 주의보 (2026-11-26)",
+      "url": "https://www.etoday.co.kr/news/view/2653232"
+    },
+    {
+      "title": "파이낸셜뉴스: 댓글 달고 구매만 하면 고수익? 사기 (2026-11-26)",
+      "url": "https://www.fnnews.com/news/202611261117209436"
+    },
+    {
+      "title": "위키트리: SNS서 친해진 상대가 '내 거래소' 권하면 멈춰라 (2026-11-18)",
+      "url": "https://www.wikitree.co.kr/articles/1175438"
+    },
+    {
+      "title": "YTN: 택배비 4천 원 내려다 270만 원 털려 (2026-12-13)",
+      "url": "https://www.ytn.co.kr/_ln/0102_202612131231543136"
+    }
+  ],
+  "notes": "헛도는 문구 16개 정리(같은 종류에 더 짧은 문구가 있어 점수 변화 없음): INSTITUTION_IMPERSONATION:중대범죄수사청, INSTITUTION_IMPERSONATION:명의도용방지, INSTITUTION_IMPERSONATION:수의계약한도, REMOTE_CONTROL:정보수정필요, REMOTE_CONTROL:원격지원, MONEY_REQUEST:상품권구매, MONEY_REQUEST:대출한도, MONEY_REQUEST:대환대출, MONEY_REQUEST:기존대출상환, URGENCY:미션마감, DEVICE_BROKEN:액정이깨, MESSENGER_CONTEXT:단체카톡방, LURE_TOPIC:등기우편, LURE_TOPIC:등기우편확인, LURE_TOPIC:모바일부고, LURE_TOPIC:모바일청첩장. 로맨스스캠 거래소 유도·출금 미끼·환급 대행 2차 피해, 노쇼 행정점검형 보조금 환급 미끼 표현 추가.",
+  "home": {
+    "stats": {
+      "year": 2025,
+      "cases": 23360,
+      "lossWon": 1257800000000,
+      "source": "경찰청 (국회 행정안전위 제출 자료)"
+    },
+    "recentCase": {
+      "date": "2026-12-22",
+      "title": "경기남부 신종피싱 1,357명 검거 (리딩방·노쇼·팀미션)",
+      "body": "경기남부경찰청이 올해 1~10월 투자리딩방·노쇼·팀미션·로맨스스캠 사기 1,357명을 검거했어요. 해외선물 투자 미끼로 215억원을 가로챈 조직도 붙잡혔어요. 돈을 먼저 보내라는 요구는 의심하고, 송금했다면 바로 112에 신고하세요.",
+      "source": "경기남부경찰청 (2026.12.22)"
+    }
+  },
+  "directory": [
+    {
+      "number": "112",
+      "name": "경찰 긴급신고"
+    },
+    {
+      "number": "182",
+      "name": "경찰민원콜센터"
+    },
+    {
+      "number": "1301",
+      "name": "검찰 콜센터"
+    },
+    {
+      "number": "1332",
+      "name": "금융감독원"
+    },
+    {
+      "number": "15771000",
+      "name": "국민건강보험공단"
+    },
+    {
+      "number": "1355",
+      "name": "국민연금공단"
+    },
+    {
+      "number": "126",
+      "name": "국세청"
+    },
+    {
+      "number": "110",
+      "name": "정부민원안내콜센터"
+    },
+    {
+      "number": "16442000",
+      "name": "건강보험심사평가원"
+    },
+    {
+      "number": "15881300",
+      "name": "우체국"
+    },
+    {
+      "number": "15881255",
+      "name": "CJ대한통운"
+    },
+    {
+      "number": "15880011",
+      "name": "한진택배"
+    },
+    {
+      "number": "15882121",
+      "name": "롯데택배"
+    },
+    {
+      "number": "15889988",
+      "name": "로젠택배"
+    },
+    {
+      "number": "15777011",
+      "name": "쿠팡"
+    },
+    {
+      "number": "15889999",
+      "name": "KB국민은행"
+    },
+    {
+      "number": "15778000",
+      "name": "신한은행"
+    },
+    {
+      "number": "15885000",
+      "name": "우리은행"
+    },
+    {
+      "number": "15991111",
+      "name": "하나은행"
+    },
+    {
+      "number": "16613000",
+      "name": "NH농협은행"
+    },
+    {
+      "number": "15662566",
+      "name": "IBK기업은행"
+    },
+    {
+      "number": "15993333",
+      "name": "카카오뱅크"
+    },
+    {
+      "number": "16617654",
+      "name": "토스뱅크"
+    },
+    {
+      "number": "15881688",
+      "name": "KB국민카드"
+    },
+    {
+      "number": "15447000",
+      "name": "신한카드"
+    },
+    {
+      "number": "15888700",
+      "name": "삼성카드"
+    },
+    {
+      "number": "15776000",
+      "name": "현대카드"
+    },
+    {
+      "number": "15888100",
+      "name": "롯데카드"
+    },
+    {
+      "number": "18001111",
+      "name": "하나카드"
+    },
+    {
+      "number": "15889955",
+      "name": "우리카드"
+    },
+    {
+      "number": "16444000",
+      "name": "NH농협카드"
+    },
+    {
+      "number": "15884000",
+      "name": "비씨카드"
+    },
+    {
+      "number": "15885114",
+      "name": "삼성화재"
+    },
+    {
+      "number": "15881001",
+      "name": "교보생명"
+    },
+    {
+      "number": "15886363",
+      "name": "한화생명"
+    },
+    {
+      "number": "15885656",
+      "name": "현대해상"
+    },
+    {
+      "number": "15880100",
+      "name": "DB손해보험"
+    },
+    {
+      "number": "15667711",
+      "name": "메리츠화재"
+    },
+    {
+      "number": "15886611",
+      "name": "KB증권"
+    },
+    {
+      "number": "15886800",
+      "name": "미래에셋증권"
+    },
+    {
+      "number": "15445000",
+      "name": "한국투자증권"
+    },
+    {
+      "number": "15990011",
+      "name": "SK텔레콤 고객센터"
+    },
+    {
+      "number": "0800116000",
+      "name": "SK텔레콤 고객센터(무료)"
+    },
+    {
+      "number": "15880010",
+      "name": "KT 고객센터"
+    },
+    {
+      "number": "15440010",
+      "name": "LG유플러스 고객센터"
+    },
+    {
+      "number": "0800197000",
+      "name": "LG유플러스 고객센터(무료)"
+    }
+  ],
+  "callTerms": {
+    "REMOTE_APP": [
+      "컴퓨터 켜",
+      "컴퓨터를 켜",
+      "피시 켜",
+      "PC 켜",
+      "인터넷 주소",
+      "주소창",
+      "주소를 불러",
+      "아이피 주소",
+      "프로그램 설치",
+      "프로그램을 설치",
+      "원격 지원",
+      "알서포트",
+      "알지뷰어",
+      "러스트데스크",
+      "화면 공유"
+    ],
+    "CREDENTIALS": [
+      "확인코드",
+      "승인코드"
+    ],
+    "ADVANCE_FEE": [
+      "물품대금을먼저",
+      "물품대금먼저",
+      "대신구매",
+      "대리구매",
+      "대신결제",
+      "선입금",
+      "참가비",
+      "식사비와함께정산",
+      "정산해드리겠",
+      "미션수익",
+      "미션실패",
+      "출금수수료",
+      "계정해제비용",
+      "세금을먼저",
+      "보증금을먼저",
+      "환급대행",
+      "보조금으로환급",
+      "제휴업체장비"
+    ],
+    "INSTITUTION": [
+      "군부대",
+      "군청직원",
+      "부대행정",
+      "수의계약",
+      "행정점검"
+    ],
+    "URGENCY": [
+      "다른팀원",
+      "만회하려면",
+      "투자금이동결",
+      "계정이정지"
+    ],
+    "LOAN_BAIT": [
+      "내가쓰는거래소",
+      "차익거래",
+      "고수익코인"
+    ]
+  },
+  "notice": {
+    "id": "2026122302",
+    "title": "SNS 연인·친구가 권하는 '거래소' 투자 사기 주의",
+    "body": "SNS·데이트앱에서 오래 친해진 상대가 \"내가 쓰는 거래소\", \"해외 플랫폼 차익거래\"라며 가입과 투자를 권하는 로맨스스캠이 이어지고 있어요. 처음엔 수익이 나는 화면을 보여 주고, 돈을 빼려 하면 출금 수수료·세금·계정 해제 비용을 먼저 내라고 하거나 투자금이 동결됐다고 겁을 줘요. 출금하려면 돈을 더 내라는 곳은 모두 사기예요.\n피해 뒤에 \"피해금을 돌려주겠다\"며 수수료를 받는 환급 대행도 2차 사기예요. 피해금 환급은 경찰(112)과 송금한 은행을 통해서만 신청하세요.",
+    "changes": [
+      "로맨스스캠 거래소·코인 투자 유도 표현 탐지(내가 쓰는 거래소, 차익거래 등)",
+      "출금 수수료·계정 해제 비용·투자금 동결 등 출금 미끼 표현 탐지",
+      "피해금 환급 대행·보조금 환급 미끼 표현 탐지",
+      "통화 분석: 출금 수수료·세금·보증금 선입금 요구 대화 탐지",
+      "효과 없이 겹치던 문구 16개 정리(탐지 성능은 그대로)"
+    ]
+  }
+}
