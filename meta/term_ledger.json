@@ -447,6 +447,46 @@
      "https://www.ajunews.com/view/20261222164226209"
     ],
     "removedVersion": null
+   },
+   "관세청": {
+    "addedVersion": "2026122801",
+    "addedAt": "2026-12-28",
+    "sources": [
+     "https://www.sideview.co.kr/news/articleView.html?idxno=20992",
+     "https://www.kyeonggi.com/article/20261225580106",
+     "https://www.diarypoint.com/news/articleView.html?idxno=8618"
+    ],
+    "removedVersion": null
+   },
+   "세관신고": {
+    "addedVersion": "2026122801",
+    "addedAt": "2026-12-28",
+    "sources": [
+     "https://www.sideview.co.kr/news/articleView.html?idxno=20992",
+     "https://www.kyeonggi.com/article/20261225580106",
+     "https://www.diarypoint.com/news/articleView.html?idxno=8618"
+    ],
+    "removedVersion": null
+   },
+   "이용정지": {
+    "addedVersion": "2026122801",
+    "addedAt": "2026-12-28",
+    "sources": [
+     "https://www.sideview.co.kr/news/articleView.html?idxno=20992",
+     "https://www.kyeonggi.com/article/20261225580106",
+     "https://www.diarypoint.com/news/articleView.html?idxno=8618"
+    ],
+    "removedVersion": null
+   },
+   "통관완료": {
+    "addedVersion": "2026122801",
+    "addedAt": "2026-12-28",
+    "sources": [
+     "https://www.sideview.co.kr/news/articleView.html?idxno=20992",
+     "https://www.kyeonggi.com/article/20261225580106",
+     "https://www.diarypoint.com/news/articleView.html?idxno=8618"
+    ],
+    "removedVersion": null
    }
   },
   "MESSENGER_CONTEXT": {
@@ -784,6 +824,16 @@
      "https://www.ytn.co.kr/_ln/0102_202612131231543136"
     ],
     "removedVersion": null
+   },
+   "수입세금": {
+    "addedVersion": "2026122801",
+    "addedAt": "2026-12-28",
+    "sources": [
+     "https://www.sideview.co.kr/news/articleView.html?idxno=20992",
+     "https://www.kyeonggi.com/article/20261225580106",
+     "https://www.diarypoint.com/news/articleView.html?idxno=8618"
+    ],
+    "removedVersion": null
    }
   },
   "NEW_NUMBER_CLAIM": {
@@ -1077,6 +1127,16 @@
     "sources": [
      "https://www.wikitree.co.kr/articles/1175438",
      "https://www.ytn.co.kr/_ln/0102_202612131231543136"
+    ],
+    "removedVersion": null
+   },
+   "이용정지예정": {
+    "addedVersion": "2026122801",
+    "addedAt": "2026-12-28",
+    "sources": [
+     "https://www.sideview.co.kr/news/articleView.html?idxno=20992",
+     "https://www.kyeonggi.com/article/20261225580106",
+     "https://www.diarypoint.com/news/articleView.html?idxno=8618"
     ],
     "removedVersion": null
    }
@@ -1482,6 +1542,36 @@
      "https://www.ajunews.com/view/20261222164226209"
     ],
     "removedVersion": null
+   },
+   "관세청": {
+    "addedVersion": "2026122801",
+    "addedAt": "2026-12-28",
+    "sources": [
+     "https://www.sideview.co.kr/news/articleView.html?idxno=20992",
+     "https://www.kyeonggi.com/article/20261225580106",
+     "https://www.diarypoint.com/news/articleView.html?idxno=8618"
+    ],
+    "removedVersion": null
+   },
+   "세관직원": {
+    "addedVersion": "2026122801",
+    "addedAt": "2026-12-28",
+    "sources": [
+     "https://www.sideview.co.kr/news/articleView.html?idxno=20992",
+     "https://www.kyeonggi.com/article/20261225580106",
+     "https://www.diarypoint.com/news/articleView.html?idxno=8618"
+    ],
+    "removedVersion": null
+   },
+   "통신사고객센터": {
+    "addedVersion": "2026122801",
+    "addedAt": "2026-12-28",
+    "sources": [
+     "https://www.sideview.co.kr/news/articleView.html?idxno=20992",
+     "https://www.kyeonggi.com/article/20261225580106",
+     "https://www.diarypoint.com/news/articleView.html?idxno=8618"
+    ],
+    "removedVersion": null
    }
   },
   "URGENCY": {
@@ -1520,6 +1610,26 @@
     "sources": [
      "https://www.wikitree.co.kr/articles/1175438",
      "https://www.ytn.co.kr/_ln/0102_202612131231543136"
+    ],
+    "removedVersion": null
+   },
+   "이용이정지": {
+    "addedVersion": "2026122801",
+    "addedAt": "2026-12-28",
+    "sources": [
+     "https://www.sideview.co.kr/news/articleView.html?idxno=20992",
+     "https://www.kyeonggi.com/article/20261225580106",
+     "https://www.diarypoint.com/news/articleView.html?idxno=8618"
+    ],
+    "removedVersion": null
+   },
+   "이용정지예정": {
+    "addedVersion": "2026122801",
+    "addedAt": "2026-12-28",
+    "sources": [
+     "https://www.sideview.co.kr/news/articleView.html?idxno=20992",
+     "https://www.kyeonggi.com/article/20261225580106",
+     "https://www.diarypoint.com/news/articleView.html?idxno=8618"
     ],
     "removedVersion": null
    }
