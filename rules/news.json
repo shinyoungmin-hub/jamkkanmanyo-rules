@@ -1,6 +1,12 @@
 {
-  "updatedAt": "2026-12-28",
+  "updatedAt": "2026-12-29",
   "items": [
+    {
+      "date": "2026-12-28",
+      "title": "중국 통신사들, 보이스피싱 막으려 해외 전화·문자 차단 나서",
+      "source": "뉴스1",
+      "url": "https://news1.kr/world/northeast-asia/6400286"
+    },
     {
       "date": "2026-12-26",
       "title": "중국·미얀마·태국 합동단속, 보이스피싱 용의자 478명 체포",
@@ -24,12 +30,6 @@
       "title": "제주서 교통 과태료 사칭 문자로 1천만원대 피해",
       "source": "뉴스1",
       "url": "https://www.news1.kr/local/jeju/6388528"
-    },
-    {
-      "date": "2026-12-13",
-      "title": "금감원, 택배비·교통범칙금 사칭 고액결제 스미싱 경보",
-      "source": "아주경제",
-      "url": "https://www.ajunews.com/view/20261213103409087"
     }
   ]
 }
