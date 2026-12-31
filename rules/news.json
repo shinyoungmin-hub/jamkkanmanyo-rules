@@ -1,6 +1,12 @@
 {
-  "updatedAt": "2026-12-31",
+  "updatedAt": "2027-01-01",
   "items": [
+    {
+      "date": "2026-12-29",
+      "title": "동남아 옮겨 다니며 한국인 노린 로맨스스캠 일당 5명, 태국서 체포",
+      "source": "전자신문",
+      "url": "https://www.etnews.com/20261229000440"
+    },
     {
       "date": "2026-12-29",
       "title": "안랩, 연말정산·택배·신년 행사 사칭 피싱 주의 당부",
@@ -24,12 +30,6 @@
       "title": "중국·미얀마·태국 합동단속, 보이스피싱 용의자 478명 체포",
       "source": "KBS",
       "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8748879"
-    },
-    {
-      "date": "2026-12-25",
-      "title": "관세청 여행자 세관신고 사이트 해킹, 약 86만명 정보 유출 추정",
-      "source": "경기일보",
-      "url": "https://www.kyeonggi.com/article/20261225580106"
     }
   ]
 }
