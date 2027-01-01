@@ -1,6 +1,18 @@
 {
-  "updatedAt": "2027-01-01",
+  "updatedAt": "2027-01-02",
   "items": [
+    {
+      "date": "2027-01-01",
+      "title": "새해 인사 가장한 '연하장 피싱' 링크 문자 주의보",
+      "source": "헤럴드경제",
+      "url": "https://biz.heraldcorp.com/article/10985762"
+    },
+    {
+      "date": "2027-01-01",
+      "title": "금감원 경고, 새해 택배 재배송비 소액 결제 스미싱 주의",
+      "source": "보안뉴스",
+      "url": "https://www.boannews.com/news/articleView.html?idxno=148353"
+    },
     {
       "date": "2026-12-29",
       "title": "동남아 옮겨 다니며 한국인 노린 로맨스스캠 일당 5명, 태국서 체포",
@@ -18,18 +30,6 @@
       "title": "서울경찰, 허위 증권거래 앱 투자사기 조직 21명 송치…피해 74억",
       "source": "경향신문",
       "url": "https://www.khan.co.kr/article/202612291331001/"
-    },
-    {
-      "date": "2026-12-28",
-      "title": "중국 통신사들, 보이스피싱 막으려 해외 전화·문자 차단 나서",
-      "source": "뉴스1",
-      "url": "https://news1.kr/world/northeast-asia/6400286"
-    },
-    {
-      "date": "2026-12-26",
-      "title": "중국·미얀마·태국 합동단속, 보이스피싱 용의자 478명 체포",
-      "source": "KBS",
-      "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8748879"
     }
   ]
 }
